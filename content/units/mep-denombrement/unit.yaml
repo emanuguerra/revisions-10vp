@@ -1,0 +1,77 @@
+slug: mep-denombrement
+subject: mep
+title: "Dénombrement : les techniques"
+subtitle: "OS MEP 10e : compter sans tout écrire. Principe multiplicatif, répétitions, factorielle, podiums, groupes et poignées de main, contraintes."
+order: 1
+ui_lang: fr
+
+levels:
+  - label: Facile
+    info: "Principe multiplicatif, cadenas, petits rangements, podiums, équipes de 2."
+  - label: Moyen
+    info: "« ou » et « et », codes lettres + chiffres, groupes de 3, retrouver le nombre de personnes, côte à côte."
+  - label: Expert
+    info: "Premier chiffre ≠ 0, chiffres différents, pièces et piles, retardataire, « pas côte à côte »."
+
+break_videos:
+  - { title: "Le principe multiplicatif et les arbres", search: "dénombrement principe multiplicatif arbre explication" }
+  - { title: "La factorielle expliquée", search: "factorielle permutation explication collège" }
+  - { title: "Le problème des poignées de main", search: "problème des poignées de main dénombrement" }
+
+lessons:
+  - slug: theorie
+    title: "1. Réviser"
+    blocks:
+      - type: html
+        file: theorie.html
+
+exercises_title: "2. Exercices"
+exercises:
+  - key: mult
+    title: Principe multiplicatif
+    generator: denombrement.multiply
+  - key: rep
+    title: Avec répétition (codes, pièces, dés)
+    generator: denombrement.repeat
+  - key: fact
+    title: Ranger tout le monde (n!)
+    generator: denombrement.factorial
+  - key: arr
+    title: Podiums et rôles (sans répétition)
+    generator: denombrement.arrange
+  - key: mains
+    title: Poignées de main et tintements
+    generator: denombrement.handshake
+  - key: groupe
+    title: Choisir un groupe (l'ordre ne compte pas)
+    generator: denombrement.choose
+  - key: quel
+    title: Quel calcul ?
+    generator: denombrement.which
+  - key: contrainte
+    title: Avec une contrainte
+    generator: denombrement.constraint
+  - key: vf
+    title: Vrai ou faux ?
+    generator: common.true_false
+    params: { kind: vf }
+
+mission:
+  mode: sequence
+  sequence: [mult, rep, quel, fact, arr, vf, mains, groupe, quel, contrainte, vf, rep]
+  title: "🎯 Mission : 12 questions"
+  description: "Toutes les techniques. +10 points au premier essai, +5 si tu corriges ta réponse (3 essais au maximum). +5 de bonus dès 3 réponses justes de suite du premier coup 🔥. Un indice coûte 3 points."
+  badges:
+    - Encore un effort ! Relis la théorie et réessaie.
+    - Apprenti·e compteur·euse
+    - As du dénombrement
+    - Maître·sse des possibilités
+
+training: true
+
+scoring:
+  first: 10
+  retry: 5
+  hint_cost: 3
+  streak_bonus: 5
+  streak_from: 3

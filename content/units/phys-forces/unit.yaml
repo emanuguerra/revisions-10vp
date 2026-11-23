@@ -1,8 +1,8 @@
 slug: phys-forces
-subject: maths
+subject: mep
 title: "Physique : forces et équilibres"
 subtitle: "MEP 10e VP (Vaud) : représenter une force, poids et masse, ressorts, lois de Newton, additionner des forces et trouver l'équilibre, avec des schémas à l'échelle et la trigonométrie."
-order: 6
+order: 3
 ui_lang: fr
 
 break_videos:

@@ -1,0 +1,31 @@
+<div class="duo">
+  <article class="box key">
+    <h2>Résoudre un problème de dénombrement</h2>
+    <ol>
+      <li><strong>Comprendre</strong> : qu'est-ce qu'on compte exactement ? Écris un ou deux exemples de « configurations ».</li>
+      <li><strong>Choisir l'outil</strong> : l'ordre compte-t-il ? peut-on répéter ? (n<sup>k</sup>, n!, n · (n − 1)…, division par k!)</li>
+      <li><strong>Contraintes d'abord</strong> : place en premier les éléments qui ont une contrainte.</li>
+      <li><strong>Cas</strong> : si un choix change les choix suivants, fais un tableau des cas et additionne.</li>
+      <li><strong>Contraire</strong> : « pas côte à côte », « au moins un » = tout − le contraire.</li>
+      <li><strong>Contrôler</strong> : le résultat est-il plausible ? Refais avec de petits nombres en écrivant tout.</li>
+    </ol>
+  </article>
+  <article class="box">
+    <h2>Exemple résolu : le voyage en avion</h2>
+    <p>Gaspard, Zélie, Ulysse et leurs parents ont les places 3A, 3B, 3C, 4A et 4B (les A à la fenêtre). Gaspard veut la fenêtre et Zélie veut être à côté de papa.</p>
+    <p><strong>Cas 1 : Gaspard en 3A.</strong> Places voisines libres pour Zélie et papa : 3B-3C ou 4A-4B, soit 2 paires · 2 ordres = 4. Les 2 autres personnes sur les 2 places restantes : 2. Total : 4 · 2 = 8.</p>
+    <p><strong>Cas 2 : Gaspard en 4A.</strong> Paires voisines libres : 3A-3B ou 3B-3C (4B n'a plus de voisin libre) : 2 · 2 = 4, puis 2 pour les autres : 8.</p>
+    <p>Total : 8 + 8 = <strong>16 configurations</strong>.</p>
+  </article>
+</div>
+<div class="duo">
+  <article class="box">
+    <h2>Exemple résolu : la ruine à pile ou face</h2>
+    <p>6 lancers, autant de piles que de faces. Parties possibles : on choisit les 3 lancers « pile » parmi 6 : 6 · 5 · 4 : 3! = <strong>20</strong>.</p>
+    <p>Parties qui <em>ne passent pas</em> par la ruine (score jamais négatif) : PPPFFF, PPFPFF, PPFFPF, PFPPFF, PFPFPF, soit 5. Les autres passent par la ruine : 20 − 5 = <strong>15</strong>.</p>
+  </article>
+  <article class="box">
+    <h2>Exemple résolu : santé !</h2>
+    <p>Un retardataire arrive et on trinque à nouveau : 15 tintements de plus. Le nouveau a trinqué avec chaque personne présente : il y avait donc 15 personnes (l'hôte et 14 invités). Avec le retardataire : <strong>15 invités</strong>, et 16 · 15 : 2 = <strong>120 tintements</strong> la 2e fois.</p>
+  </article>
+</div>

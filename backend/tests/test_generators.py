@@ -248,3 +248,26 @@ def test_calcul_litteral_test_questions():
     gen = lambda key, seed: GENERATORS[f"litteral.{key}"](ctx_for(unit, {"title": "t", "params": {}}, 0, seed))
     assert check_answer("16x^8", "16x^8", "reduced").status == "correct"
     assert any(g.answer == ["6x - 6"] for g in (gen("ts_squares", s) for s in range(100)))
+
+
+def test_counting_explanations_reach_the_answer():
+    """Dénombrement: the worked solution (formula) ends on the answer counted by brute force,
+    and the answers of the class worksheet are right."""
+    from app.generators.denombrement import _adjacent, _ruined, _walks, n_
+    for slug in ("mep-denombrement", "mep-denombrement-problemes"):
+        unit = next(u for u in UNITS if u["slug"] == slug)
+        for ex in unit["exercises"]:
+            if not ex["generator"].startswith("denombrement.") or ex["generator"] == "denombrement.which":
+                continue
+            for level in range(3):
+                for i in range(60):
+                    g = GENERATORS[ex["generator"]](ctx_for(unit, ex, level, i))
+                    body = g.explain.split("Réponse :")[0]
+                    assert n_(int(g.answer)) in body or str(int(g.answer)) in body, (ex["key"], level, g.prompt, g.explain)
+    from itertools import permutations
+    people = ["G", "Z", "U", "papa", "maman"]
+    count = lambda seats, ok: sum(ok(dict(zip(people, p))) for p in permutations(seats))  # noqa: E731
+    assert count(["3A", "3B", "3C", "4A", "4B"], lambda a: a["G"].endswith("A") and _adjacent(a["Z"], a["papa"])) == 16
+    assert count(["5A", "5B", "5C", "6A", "6B"], lambda a: a["Z"].endswith("A") and a["U"].endswith("A")
+                 and not _adjacent(a["G"], a["Z"])) == 8
+    assert len(_walks(6)) == 20 and sum(map(_ruined, _walks(6))) == 15

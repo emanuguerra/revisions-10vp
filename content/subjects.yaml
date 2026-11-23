@@ -16,6 +16,15 @@ subjects:
       - Aires et volumes
       - Statistiques et probabilités
 
+  - slug: mep
+    title: Maths-physique (OS MEP)
+    color: "#d9480f"
+    order: 2
+    planned:
+      - Probabilités
+      - "Physique : moment d'une force, Archimède, frottement"
+      - "Optique : lentilles"
+
   - slug: francais
     title: Français
     color: "#c2352b"

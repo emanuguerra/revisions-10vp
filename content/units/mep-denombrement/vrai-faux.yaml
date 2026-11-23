@@ -1,0 +1,50 @@
+kind: vf
+items:
+- key: vf-ou
+  statement: "« 3 soupes ou 4 salades » donne 3 · 4 = 12 entrées possibles."
+  'true': false
+  why: "« ou » s'additionne : 3 + 4 = 7 entrées. On multiplie pour des étapes successives (« et puis »)."
+- key: vf-fact
+  statement: "5! = 5 · 4 · 3 · 2 · 1 = 120."
+  'true': true
+  why: "La factorielle multiplie tous les entiers de 5 jusqu'à 1."
+- key: vf-cadenas
+  statement: "Un cadenas à 3 molettes (0 à 9) a 10 · 9 · 8 = 720 codes."
+  'true': false
+  why: "Sur un cadenas, on peut répéter un chiffre (1-1-7) : 10 · 10 · 10 = 1 000 codes."
+- key: vf-podium
+  statement: "Pour un podium (or, argent, bronze), l'ordre compte."
+  'true': true
+  why: "Être 1er ou 3e, ce n'est pas pareil : Léa-Tom-Max et Max-Tom-Léa sont deux podiums différents."
+- key: vf-equipe
+  statement: "Choisir 2 élèves parmi 10 pour une équipe : 10 · 9 = 90 possibilités."
+  'true': false
+  why: "Dans une équipe, l'ordre ne compte pas : A-B et B-A sont la même équipe. 90 : 2 = 45."
+- key: vf-mains
+  statement: "Si 6 personnes se serrent toutes la main, il y a 6 · 5 : 2 = 15 poignées de main."
+  'true': true
+  why: "Chacun serre 5 mains, et chaque poignée est comptée deux fois."
+- key: vf-zero
+  statement: "Il y a 1 000 nombres à 3 chiffres."
+  'true': false
+  why: "Un nombre ne commence pas par 0 : de 100 à 999, il y en a 9 · 10 · 10 = 900."
+- key: vf-pieces
+  statement: "En lançant 5 fois une pièce, on peut obtenir 2 · 5 = 10 suites différentes."
+  'true': false
+  why: "Chaque lancer double le nombre de suites : 2 · 2 · 2 · 2 · 2 = 2⁵ = 32."
+- key: vf-contraire
+  statement: "Pour compter les rangements où A et B ne sont PAS côte à côte, on peut calculer : tous les rangements − ceux où ils sont côte à côte."
+  'true': true
+  why: "C'est la méthode du contraire (complémentaire), souvent plus simple."
+- key: vf-bloc
+  statement: "5 personnes sur un banc, Léa et Tom côte à côte : 4! = 24 dispositions."
+  'true': false
+  why: "Le bloc Léa+Tom et les 3 autres : 4! = 24, mais dans le bloc il y a 2 ordres (Léa-Tom ou Tom-Léa) : 2 · 24 = 48."
+- key: vf-croit
+  statement: "10! est plus grand qu'un million."
+  'true': true
+  why: "10! = 3 628 800. Les factorielles grandissent très vite."
+- key: vf-arrive
+  statement: "Quand une personne arrive dans un groupe de 8 qui trinque, il y a 8 tintements de plus."
+  'true': true
+  why: "La nouvelle personne trinque une fois avec chacune des 8 personnes présentes ; les autres ont déjà trinqué entre elles."

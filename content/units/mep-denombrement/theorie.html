@@ -1,0 +1,63 @@
+<div class="duo">
+  <article class="box key">
+    <h2>Le principe multiplicatif</h2>
+    <p>Quand un choix se fait en <strong>plusieurs étapes</strong>, on <strong>multiplie</strong> le nombre de possibilités de chaque étape.</p>
+    <p>3 t-shirts et 4 pantalons : pour <em>chaque</em> t-shirt, 4 pantalons possibles, donc <strong>3 · 4 = 12</strong> tenues. Un <strong>arbre</strong> le montre : 3 branches, chacune se divise en 4.</p>
+    <div class="formulas">
+      <div><span class="small">« et puis »</span><span class="f">on multiplie</span><span class="muted">3 entrées et 4 plats : 3 · 4</span></div>
+      <div><span class="small">« ou »</span><span class="f">on additionne</span><span class="muted">2 soupes ou 3 salades : 2 + 3</span></div>
+    </div>
+  </article>
+  <article class="box">
+    <h2>Les deux questions à se poser</h2>
+    <ol>
+      <li><strong>L'ordre compte-t-il ?</strong> Un podium (or, argent, bronze) : oui. Une équipe de 3 : non.</li>
+      <li><strong>Peut-on répéter ?</strong> Un code de cadenas : oui (1-1-7). Des personnes sur des chaises : non.</li>
+    </ol>
+    <table>
+      <tr><th></th><th>avec répétition</th><th>sans répétition</th></tr>
+      <tr><th>l'ordre compte</th><td>n · n · n = n<sup>k</sup></td><td>n · (n − 1) · (n − 2)…</td></tr>
+      <tr><th>l'ordre ne compte pas</th><td class="muted">(pas en 10e)</td><td>n · (n − 1) · (n − 2)… : k!</td></tr>
+    </table>
+  </article>
+</div>
+
+<div class="duo">
+  <article class="box">
+    <h2>Avec répétition : n<sup>k</sup></h2>
+    <p>Chaque position peut prendre toutes les valeurs.</p>
+    <ul>
+      <li>Cadenas de 4 molettes (0 à 9) : 10 · 10 · 10 · 10 = 10<sup>4</sup> = 10 000 codes.</li>
+      <li>6 lancers de pièce : 2<sup>6</sup> = 64 suites de P et F.</li>
+      <li>Nombres de 1 à 6 chiffres : de 1 à 999 999, donc 999 999 nombres.</li>
+    </ul>
+    <p class="muted">Attention au premier chiffre d'un nombre : il ne peut pas être 0. Nombres à 3 chiffres : 9 · 10 · 10 = 900.</p>
+  </article>
+  <article class="box">
+    <h2>Ranger : factorielle n!</h2>
+    <p>Ranger <strong>n</strong> objets différents : n choix pour la 1re place, n − 1 pour la 2e… jusqu'à 1.</p>
+    <p class="f">n! = n · (n − 1) · … · 2 · 1</p>
+    <p>7 personnes sur un banc : 7! = 7 · 6 · 5 · 4 · 3 · 2 · 1 = <strong>5 040</strong>. Ça grandit très vite : 10! = 3 628 800.</p>
+    <p>Ranger seulement <strong>k places</strong> parmi n (podium de 3 parmi 8) : on s'arrête après k facteurs : 8 · 7 · 6 = 336.</p>
+  </article>
+</div>
+
+<div class="duo">
+  <article class="box">
+    <h2>Choisir un groupe : diviser</h2>
+    <p>Si l'ordre ne compte pas, on compte d'abord <em>avec</em> l'ordre, puis on divise par le nombre d'ordres d'un groupe.</p>
+    <p>Équipe de 2 parmi 10 : 10 · 9 = 90 avec l'ordre ; chaque équipe est comptée 2 fois (A-B et B-A), donc <strong>90 : 2 = 45</strong>.</p>
+    <p>Groupe de 3 parmi 10 : 10 · 9 · 8 = 720, chaque groupe compté 3! = 6 fois : 720 : 6 = <strong>120</strong>.</p>
+    <p><strong>Poignées de main</strong> (ou tintements de verres) entre n personnes : <span class="f">n · (n − 1) : 2</span>. Une personne qui arrive serre la main de toutes celles qui sont là : n poignées en plus.</p>
+  </article>
+  <article class="box key">
+    <h2>Les contraintes</h2>
+    <ul>
+      <li><strong>Commence par la contrainte</strong> : « Gaspard à la fenêtre » → place Gaspard d'abord, puis les autres.</li>
+      <li><strong>Côte à côte</strong> : colle les deux en un <em>bloc</em>. 5 personnes dont A et B ensemble : 4! rangements du bloc et des 3 autres, · 2 ordres dans le bloc = 48.</li>
+      <li><strong>Pas côte à côte</strong>, <strong>au moins un</strong> : compte le <em>contraire</em> et soustrais du total. 5! − 48 = 72.</li>
+      <li><strong>Sépare en cas</strong> quand une place change les choix suivants (fais un tableau), puis additionne les cas.</li>
+    </ul>
+    <p class="muted">Pour vérifier, essaie avec de petits nombres et écris toutes les possibilités.</p>
+  </article>
+</div>

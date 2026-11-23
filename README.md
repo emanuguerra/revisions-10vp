@@ -53,6 +53,8 @@ content/
       dialoge.yaml                 {kind: dialog}: what someone says, the right reply, 3 wrong replies
       wie-gehts.html               lesson
     allemand-kleidung/             chapter 4 "Kaufen, verkaufen, leihen", same layout, lektion.html
+    mep-denombrement/              Maths-physique (OS MEP): counting techniques (generators/denombrement.py)
+    mep-denombrement-problemes/    complete counting problems with worked solutions (answers checked by brute force)
     phys-forces/                   physique MEP: forces (generators/forces.py, figure "forces" on squared paper)
     fr-vieille-dame/               français: La Visite de la vieille dame (common.mcq, common.order for the chronology)
     geo-climat/                    géographie, climate change (generators/climat.py + common.mcq)

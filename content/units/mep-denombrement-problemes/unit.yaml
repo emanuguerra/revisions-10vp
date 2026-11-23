@@ -1,0 +1,77 @@
+slug: mep-denombrement-problemes
+subject: mep
+title: "Dénombrement : problèmes"
+subtitle: "OS MEP 10e : des problèmes complets comme en classe (avion, pile ou face, plaques, santé, banc, chemins, drapeaux, tournois), avec la solution détaillée."
+order: 2
+ui_lang: fr
+
+levels:
+  - label: Facile
+    info: "Une seule contrainte, petits nombres."
+  - label: Moyen
+    info: "Deux contraintes, problèmes du cahier d'exercices."
+  - label: Expert
+    info: "Trois contraintes, « au moins un », passer par un point, cas à séparer."
+
+break_videos:
+  - { title: "Résoudre un problème de dénombrement", search: "problème de dénombrement méthode exercice corrigé" }
+
+lessons:
+  - slug: methode
+    title: "1. Méthode et exemples"
+    blocks:
+      - type: html
+        file: methode.html
+
+exercises_title: "2. Problèmes"
+exercises:
+  - key: avion
+    title: Voyage en avion
+    generator: denombrement.prob_plane
+  - key: ruine
+    title: La ruine à pile ou face
+    generator: denombrement.prob_ruin
+  - key: plaques
+    title: Plaques d'immatriculation
+    generator: denombrement.prob_plates
+  - key: sante
+    title: Santé !
+    generator: denombrement.prob_toast
+  - key: banc
+    title: Chez le dentiste
+    generator: denombrement.prob_bench
+  - key: chemins
+    title: Chemins en ville
+    generator: denombrement.prob_paths
+  - key: nombres
+    title: Nombres à 3 chiffres
+    generator: denombrement.prob_numbers
+  - key: drapeaux
+    title: Drapeaux
+    generator: denombrement.prob_flags
+  - key: tournoi
+    title: Tournois
+    generator: denombrement.prob_tournament
+  - key: comite
+    title: Comités
+    generator: denombrement.prob_committee
+
+mission:
+  mode: sequence
+  sequence: [avion, sante, ruine, banc, plaques, chemins, nombres, drapeaux, tournoi, comite]
+  title: "🧩 Mission : 10 problèmes"
+  description: "Un problème de chaque sorte. Lis bien l'énoncé, écris un exemple, puis compte. Après ta réponse : la solution détaillée. +10 points au premier essai, +5 si tu corriges (3 essais). Un indice coûte 3 points."
+  badges:
+    - Encore un effort ! Relis la méthode et les exemples.
+    - Bon·ne chercheur·euse
+    - As des problèmes
+    - Champion·ne du dénombrement
+
+training: true
+
+scoring:
+  first: 10
+  retry: 5
+  hint_cost: 3
+  streak_bonus: 5
+  streak_from: 3
