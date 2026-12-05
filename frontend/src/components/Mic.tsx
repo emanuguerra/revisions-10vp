@@ -13,6 +13,14 @@ export const dictationSupported = !!RecognitionCtor;
 const recordingSupported = typeof navigator !== "undefined" && !!navigator.mediaDevices?.getUserMedia
   && typeof window !== "undefined" && "MediaRecorder" in window;
 
+const DICTATION_ERRORS: Record<string, string> = {
+  "network": "La dictée a besoin d'internet et du service de Google (elle ne marche pas dans Brave ni dans certains Edge). L'enregistrement continue : réécoute-toi, puis écris ta réponse.",
+  "not-allowed": "Micro refusé pour la dictée : autorise le micro (icône à gauche de l'adresse).",
+  "service-not-allowed": "Ce navigateur bloque la dictée (essaie Chrome). L'enregistrement continue : réécoute-toi, puis écris ta réponse.",
+  "audio-capture": "La dictée ne trouve pas le micro. Vérifie le micro choisi dans le navigateur.",
+  "language-not-supported": "La dictée ne connaît pas cette langue dans ce navigateur (essaie Chrome). L'enregistrement continue.",
+};
+
 interface Props {
   lang: string;                        // "en-GB", "de-DE"
   disabled: boolean;
@@ -28,6 +36,9 @@ export function Mic({ lang, disabled, onText }: Props) {
   const recorder = useRef<MediaRecorder | null>(null);
   const stream = useRef<MediaStream | null>(null);
   const chunks = useRef<Blob[]>([]);
+  const fatal = useRef(false);
+  const recordingRef = useRef(false);
+  const [dictating, setDictating] = useState(false);
 
   useEffect(() => () => stop(), []);  // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (disabled && on) stop(); }, [disabled]);  // eslint-disable-line react-hooks/exhaustive-deps
@@ -36,6 +47,8 @@ export function Mic({ lang, disabled, onText }: Props) {
   async function start() {
     setError(null);
     setInterim("");
+    fatal.current = false;
+    recordingRef.current = true;
     if (recordingSupported) {
       try {
         stream.current = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -43,42 +56,53 @@ export function Mic({ lang, disabled, onText }: Props) {
         const r = new MediaRecorder(stream.current);
         r.ondataavailable = e => { if (e.data.size) chunks.current.push(e.data); };
         r.onstop = () => {
+          if (!chunks.current.length) return;  // nothing recorded: no empty player
           const blob = new Blob(chunks.current, { type: r.mimeType || "audio/webm" });
           setAudio(old => { if (old) URL.revokeObjectURL(old); return URL.createObjectURL(blob); });
         };
-        r.start();
+        r.start(250);  // a chunk every 250 ms, so a short answer is not lost
         recorder.current = r;
       } catch {
         setError("Micro refusé : autorise le micro dans le navigateur (icône à gauche de l'adresse).");
         return;
       }
     }
-    if (RecognitionCtor) {
-      const r = new RecognitionCtor();
-      r.lang = lang;
-      r.continuous = true;
-      r.interimResults = true;
-      r.onresult = (e: any) => {
-        let live = "";
-        for (let i = e.resultIndex; i < e.results.length; i++) {
-          const res = e.results[i];
-          if (res.isFinal) onText(res[0].transcript.trim());
-          else live += res[0].transcript;
-        }
-        setInterim(live);
-      };
-      r.onerror = (e: any) => {
-        if (e.error === "not-allowed") setError("Micro refusé : autorise le micro dans le navigateur.");
-        else if (e.error !== "no-speech" && e.error !== "aborted") setError("La dictée s'est arrêtée : réessaie, ou écris ta réponse.");
-      };
-      r.onend = () => { if (rec.current === r) stop(); };
-      try { r.start(); } catch { /* already started */ }
-      rec.current = r;
-    }
+    if (RecognitionCtor) startDictation();
     setOn(true);
   }
 
+  // Dictation can fail on its own (no network, browser without the service): the recording goes on,
+  // and the student can still listen to it and type. Chrome ends dictation after a silence: restart it.
+  function startDictation() {
+    const r = new RecognitionCtor!();
+    r.lang = lang;
+    r.continuous = true;
+    r.interimResults = true;
+    r.onresult = (e: any) => {
+      let live = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const res = e.results[i];
+        if (res.isFinal) onText(res[0].transcript.trim());
+        else live += res[0].transcript;
+      }
+      setInterim(live);
+    };
+    r.onerror = (e: any) => {
+      if (e.error === "no-speech" || e.error === "aborted") return;
+      fatal.current = true;
+      setError(DICTATION_ERRORS[e.error] ?? `La dictée ne marche pas ici (${e.error}). L'enregistrement continue : réécoute-toi, puis écris ta réponse.`);
+    };
+    r.onend = () => {
+      if (rec.current !== r) return;
+      if (fatal.current || !recordingRef.current) { rec.current = null; setDictating(false); if (!recorder.current) stop(); return; }
+      try { r.start(); } catch { rec.current = null; setDictating(false); }
+    };
+    try { r.start(); rec.current = r; setDictating(true); } catch { setDictating(false); }
+  }
+
   function stop() {
+    recordingRef.current = false;
+    setDictating(false);
     const r = rec.current;
     rec.current = null;
     try { r?.stop(); } catch { /* ignore */ }
@@ -99,7 +123,7 @@ export function Mic({ lang, disabled, onText }: Props) {
         onClick={() => (on ? stop() : start())} aria-pressed={on}>
         {on ? "⏹ Arrêter" : "🎤 Parler"}
       </button>
-      {on && <span className="mic-live">{interim || (dictationSupported ? "J'écoute…" : "Enregistrement…")}</span>}
+      {on && <span className="mic-live">{interim || (dictating ? "J'écoute…" : "🔴 Enregistrement… (appuie sur Arrêter quand tu as fini)")}</span>}
       {!on && audio && <audio controls src={audio} aria-label="Réécouter ma réponse" />}
       {!dictationSupported && !on && (
         <span className="muted small-note">Dictée non disponible ici (essaie Chrome, Edge ou Safari) : enregistre-toi, puis écris ce que tu as dit.</span>
