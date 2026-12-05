@@ -1,0 +1,201 @@
+# Questions de l'examinateur (oral TS, A2). Mots-clés allemands (début de mot) ; accents et majuscules ignorés
+# (ä = a, ö = o, ü = u, ß = ss).
+kind: oral
+items:
+# --- Ich ----------------------------------------------------------------------
+- key: dq-vorstellen
+  category: ich
+  question: Stell dich bitte vor.
+  fr: Présente-toi.
+  ideas:
+    - { idea: "Ton nom", hint: "Ich heiße… / Mein Name ist…", keywords: [ich heisse, ich heiße, mein name, ich bin] }
+    - { idea: "Ton âge", hint: "Ich bin … Jahre alt", keywords: [jahre alt, vierzehn, funfzehn, fünfzehn, sechzehn, "14", "15", "16"] }
+    - { idea: "Où tu habites", hint: "Ich wohne in…", keywords: [ich wohne, wohne in, komme aus, lausanne, schweiz] }
+    - { idea: "Un détail (famille, loisir)", hint: "Ich habe… / Ich spiele gern…", keywords: [ich habe, bruder, schwester, gern, hobby, spiele, mag] }
+  pass: 3
+  model: "Ich heiße Leo und ich bin fünfzehn Jahre alt. Ich wohne in Lausanne. Ich habe eine Schwester und ich spiele gern Fußball."
+- key: dq-familie
+  category: ich
+  question: Erzähl mir etwas über deine Familie.
+  fr: Parle-moi de ta famille.
+  ideas:
+    - { idea: "Les membres", hint: "Ich habe einen Bruder… meine Mutter…", keywords: [mutter, vater, mama, papa, bruder, schwester, eltern, geschwister, oma, opa, grosseltern, einzelkind, familie] }
+    - { idea: "Une description", hint: "Er ist… Jahre alt / sie ist nett", keywords: [jahre alt, er ist, sie ist, arbeitet, nett, lustig, gross, klein, alter, junger, sympathisch, streng] }
+    - { idea: "Ensemble / ton avis", hint: "Wir… zusammen / ich verstehe mich gut mit…", keywords: [wir, zusammen, verstehe, mag, liebe, nervt, toll] }
+  pass: 2
+  model: "Meine Familie hat vier Personen: meine Mutter, mein Vater, mein Bruder und ich. Mein Bruder ist achtzehn und sehr lustig. Am Wochenende wandern wir oft zusammen."
+- key: dq-freund
+  category: ich
+  question: Wie ist dein bester Freund oder deine beste Freundin?
+  fr: Comment est ton meilleur ami / ta meilleure amie ?
+  ideas:
+    - { idea: "Son nom", hint: "Er/Sie heißt…", keywords: [heisst, heißt, name, mein bester, meine beste] }
+    - { idea: "Son physique", hint: "Er hat kurze Haare…", keywords: [haare, augen, gross, klein, brille, blond, braun, schwarz] }
+    - { idea: "Son caractère", hint: "Sie ist nett, lustig…", keywords: [nett, lustig, freundlich, sympathisch, schuchtern, schüchtern, intelligent, sportlich, hilfsbereit, cool, witzig] }
+  pass: 2
+  model: "Mein bester Freund heißt Noah. Er ist groß und hat kurze braune Haare. Er ist sehr lustig und sportlich."
+- key: dq-wohnen
+  category: ich
+  question: Wo wohnst du? Beschreib deine Wohnung oder dein Haus.
+  fr: Où habites-tu ? Décris ton logement.
+  ideas:
+    - { idea: "La ville", hint: "Ich wohne in…", keywords: [ich wohne, wohne in, stadt, dorf, lausanne, bei] }
+    - { idea: "Le logement", hint: "Wir haben eine Wohnung mit…", keywords: [wohnung, haus, zimmer, kuche, küche, garten, balkon, stock, schlafzimmer] }
+    - { idea: "Ton avis", hint: "Ich finde es… weil…", keywords: [finde, mag, weil, schon, schön, gross, klein, ruhig, laut, toll] }
+  pass: 2
+  model: "Ich wohne in Lausanne in einer Wohnung. Sie hat drei Zimmer, eine Küche und einen kleinen Balkon. Ich finde sie schön, weil man den See sieht."
+# --- Gefühle (Geni@l klick: Wie geht's denn so?) ------------------------------
+- key: dq-wie-gehts
+  category: gefuehle
+  question: Wie geht es dir heute? Warum?
+  fr: Comment vas-tu aujourd'hui ? Pourquoi ?
+  ideas:
+    - { idea: "Ton état", hint: "Mir geht es gut / Ich bin müde…", keywords: [mir geht, gut, super, toll, schlecht, nicht so gut, so lala, mude, müde, froh, glucklich, glücklich, traurig, nervos, nervös, gestresst] }
+    - { idea: "Une raison (weil / denn)", hint: "weil… / denn…", keywords: [weil, denn, deshalb, darum] }
+  pass: 2
+  model: "Mir geht es heute nicht so gut, weil ich müde bin. Ich habe gestern zu spät geschlafen."
+- key: dq-froh
+  category: gefuehle
+  question: Wann bist du froh? Was macht dich glücklich?
+  fr: Quand es-tu content·e ? Qu'est-ce qui te rend heureux / heureuse ?
+  ideas:
+    - { idea: "Une situation (wenn…)", hint: "Ich bin froh, wenn…", keywords: [wenn, bin froh, glucklich, glücklich, macht mich, freue mich] }
+    - { idea: "Un exemple concret", hint: "…wenn ich Fußball spiele / Ferien habe", keywords: [ferien, freunde, spiele, wochenende, musik, sport, familie, geburtstag, gute note, schnee, sonne] }
+  pass: 2
+  model: "Ich bin froh, wenn ich Ferien habe und mit meinen Freunden Zeit verbringe. Musik macht mich auch glücklich."
+- key: dq-aerger
+  category: gefuehle
+  question: Was ärgert dich? Wann bist du wütend oder gestresst?
+  fr: Qu'est-ce qui t'énerve ? Quand es-tu fâché·e ou stressé·e ?
+  ideas:
+    - { idea: "Un sentiment", hint: "Ich bin wütend / gestresst / es ärgert mich", keywords: [argert, ärgert, wutend, wütend, sauer, gestresst, nervt, bose, böse, traurig] }
+    - { idea: "Une situation (wenn…)", hint: "…wenn ich viele Prüfungen habe", keywords: [wenn, prufung, prüfung, test, hausaufgaben, bruder, schwester, verspatung, verspätung, streit, verliere] }
+  pass: 2
+  model: "Ich bin gestresst, wenn ich viele Prüfungen habe. Es ärgert mich, wenn mein Bruder mein Handy nimmt."
+# --- Schule -------------------------------------------------------------------
+- key: dq-lieblingsfach
+  category: schule
+  question: Was ist dein Lieblingsfach? Warum?
+  fr: Quelle est ta branche préférée ? Pourquoi ?
+  ideas:
+    - { idea: "La branche", hint: "Mein Lieblingsfach ist…", keywords: [mathe, deutsch, englisch, franzosisch, französisch, physik, biologie, geschichte, geografie, sport, musik, kunst, informatik, lieblingsfach, fach] }
+    - { idea: "Une raison (weil)", hint: "weil…", keywords: [weil, denn, deshalb] }
+    - { idea: "Un détail", hint: "der Lehrer ist nett, es ist interessant", keywords: [lehrer, lehrerin, interessant, einfach, leicht, spass, spaß, toll, gut in] }
+  pass: 2
+  model: "Mein Lieblingsfach ist Mathe, weil ich gern Probleme löse. Die Lehrerin erklärt sehr gut."
+- key: dq-schultag
+  category: schule
+  question: Wie sieht ein normaler Schultag bei dir aus?
+  fr: Comment se passe une journée d'école normale ?
+  ideas:
+    - { idea: "Les heures", hint: "Die Schule beginnt um…", keywords: [beginnt, fangt an, fängt an, um, uhr, endet, aus, morgens, nachmittags] }
+    - { idea: "Les cours ou la pause", hint: "Wir haben… Stunden, in der Pause…", keywords: [stunde, unterricht, pause, mittag, kantine, fach, mathe, deutsch] }
+    - { idea: "Avant / après", hint: "Ich stehe um… auf, nach der Schule…", keywords: [stehe, auf, bus, fahrrad, zu fuss, zu fuß, nach der schule, hausaufgaben, nach hause] }
+  pass: 2
+  model: "Ich stehe um sieben Uhr auf und fahre mit dem Bus zur Schule. Die Schule beginnt um acht Uhr. Am Mittag esse ich in der Kantine. Nach der Schule mache ich meine Hausaufgaben."
+# --- Freizeit -----------------------------------------------------------------
+- key: dq-freizeit
+  category: freizeit
+  question: Was machst du in deiner Freizeit?
+  fr: Que fais-tu pendant ton temps libre ?
+  ideas:
+    - { idea: "Une activité", hint: "Ich spiele… / Ich gehe…", keywords: [spiele, gehe, sehe, schaue, lese, hore, höre, treffe, schwimme, fahre, tanze, zeichne, koche, trainiere, fussball, fußball, musik, gamen] }
+    - { idea: "Quand / combien de fois", hint: "jeden Tag, am Wochenende, zweimal pro Woche", keywords: [jeden, oft, manchmal, immer, nie, am wochenende, montag, dienstag, mittwoch, donnerstag, freitag, samstag, sonntag, mal pro woche, zweimal, einmal, nach der schule] }
+    - { idea: "Ton avis (gern, weil)", hint: "Ich… gern, weil…", keywords: [gern, weil, macht spass, macht spaß, toll, super, liebe, mag, lieblings] }
+  pass: 2
+  model: "In meiner Freizeit spiele ich Basketball. Ich trainiere zweimal pro Woche. Ich höre auch gern Musik, weil das entspannend ist."
+- key: dq-wochenende
+  category: freizeit
+  question: Was hast du letztes Wochenende gemacht?
+  fr: Qu'as-tu fait le week-end passé ? (au passé composé)
+  ideas:
+    - { idea: "Passé composé (haben/sein + participe)", hint: "Ich habe… gespielt / Ich bin… gegangen", keywords: [habe, bin, gespielt, gemacht, gesehen, gegangen, gefahren, besucht, getroffen, gegessen, gelesen, geschlafen, gekauft, war, hatte] }
+    - { idea: "Avec qui / où", hint: "mit meinen Freunden, im Kino…", keywords: [mit, freunden, familie, eltern, zu hause, kino, stadt, bergen, see] }
+    - { idea: "Ton avis", hint: "Es war super / langweilig", keywords: [es war, super, toll, langweilig, schon, schön, lustig, gut] }
+  pass: 2
+  model: "Letzten Samstag bin ich mit meinen Freunden ins Kino gegangen. Am Sonntag habe ich zu Hause Videospiele gespielt. Es war super."
+- key: dq-handy
+  category: freizeit
+  question: Wie lange bist du jeden Tag am Handy? Was machst du damit?
+  fr: Combien de temps passes-tu sur ton portable chaque jour ? Pour faire quoi ?
+  ideas:
+    - { idea: "Combien de temps", hint: "ungefähr zwei Stunden pro Tag", keywords: [stunde, minuten, pro tag, jeden tag, ungefahr, ungefähr, viel, wenig] }
+    - { idea: "Pour faire quoi", hint: "Ich chatte, ich schaue Videos…", keywords: [chatte, schreibe, nachrichten, videos, musik, spiele, instagram, tiktok, youtube, snapchat, whatsapp, fotos] }
+  pass: 2
+  model: "Ich bin ungefähr zwei Stunden pro Tag am Handy. Ich chatte mit meinen Freunden und schaue Videos auf YouTube."
+# --- Kleidung (Geni@l klick: Kaufen, verkaufen, leihen) -----------------------
+- key: dq-kleidung
+  category: kleidung
+  question: Was trägst du gern? Was ist dein Lieblingskleidungsstück?
+  fr: Qu'aimes-tu porter ? Quel est ton vêtement préféré ?
+  ideas:
+    - { idea: "Des vêtements", hint: "Ich trage gern Jeans, einen Pulli…", keywords: [jeans, hose, pulli, pullover, t shirt, hemd, jacke, kleid, rock, schuhe, turnschuhe, sneakers, mutze, mütze, kappe, hoodie] }
+    - { idea: "Couleur ou style", hint: "schwarz, bequem, sportlich…", keywords: [schwarz, weiss, weiß, blau, rot, grun, grün, grau, bequem, sportlich, modisch, cool, alt, neu] }
+    - { idea: "Une raison", hint: "weil…", keywords: [weil, denn] }
+  pass: 2
+  model: "Ich trage gern Jeans und einen Hoodie, weil das bequem ist. Mein Lieblingskleidungsstück ist meine schwarze Jacke."
+- key: dq-mode
+  category: kleidung
+  question: Ist Mode für dich wichtig? Warum oder warum nicht?
+  fr: La mode est-elle importante pour toi ? Pourquoi (pas) ?
+  ideas:
+    - { idea: "Ton avis", hint: "Mode ist für mich (nicht) wichtig", keywords: [wichtig, nicht wichtig, egal, ich finde, meiner meinung] }
+    - { idea: "Une raison", hint: "weil…", keywords: [weil, denn, deshalb] }
+  pass: 2
+  model: "Mode ist für mich nicht so wichtig, weil ich lieber bequeme Kleidung trage. Aber ich mag schöne Turnschuhe."
+- key: dq-einkaufen
+  category: kleidung
+  question: Wo kaufst du deine Kleidung? Kaufst du auch Secondhand?
+  fr: Où achètes-tu tes vêtements ? Achètes-tu aussi de seconde main ?
+  ideas:
+    - { idea: "Où", hint: "im Geschäft, online, im Einkaufszentrum", keywords: [geschaft, geschäft, laden, online, internet, einkaufszentrum, stadt, markt, flohmarkt, secondhand, brockenhaus] }
+    - { idea: "Avec qui / avis / raison", hint: "mit meiner Mutter… weil es billiger ist", keywords: [mit, weil, billig, billiger, teuer, umwelt, gern, nicht gern] }
+  pass: 2
+  model: "Ich kaufe meine Kleidung meistens online oder in der Stadt mit meiner Mutter. Manchmal kaufe ich Secondhand, weil es billiger und gut für die Umwelt ist."
+- key: dq-leihen
+  category: kleidung
+  question: Leihst du manchmal Sachen von Freunden? Was?
+  fr: Empruntes-tu parfois des choses à tes amis ? Quoi ?
+  ideas:
+    - { idea: "Emprunter / prêter", hint: "Ich leihe… / Mein Freund leiht mir…", keywords: [leihe, leiht, ausleihen, geliehen, borgen, gebe] }
+    - { idea: "Un objet", hint: "ein Buch, ein Velo, eine Jacke…", keywords: [buch, velo, fahrrad, jacke, spiel, handy, ladegerat, ladegerät, stift, kleid, schuhe, geld, kopfhorer, kopfhörer] }
+  pass: 2
+  model: "Ja, manchmal leihe ich Bücher oder Videospiele von meinem Freund. Er leiht mir auch sein Velo."
+# --- Ferien und Zukunft -------------------------------------------------------
+- key: dq-ferien
+  category: ferien
+  question: Wo warst du in den letzten Ferien? Was hast du gemacht?
+  fr: Où étais-tu pendant tes dernières vacances ? Qu'as-tu fait ?
+  ideas:
+    - { idea: "Où / avec qui", hint: "Ich war in… / Ich bin nach… gefahren", keywords: [war, bin, gefahren, geflogen, italien, frankreich, spanien, deutschland, bergen, meer, strand, familie] }
+    - { idea: "Activités (passé)", hint: "Ich habe… geschwommen / besucht", keywords: [habe, geschwommen, besucht, gespielt, gegessen, gesehen, gewandert, ski gefahren, gemacht] }
+    - { idea: "Ton avis", hint: "Es war toll", keywords: [es war, toll, super, schon, schön, langweilig, heiss, heiß, kalt] }
+  pass: 2
+  model: "In den Sommerferien war ich mit meiner Familie in Italien. Wir haben am Strand gespielt und ich bin jeden Tag geschwommen. Es war super."
+- key: dq-beruf
+  category: zukunft
+  question: Was möchtest du später werden? Warum?
+  fr: Que voudrais-tu faire plus tard ? Pourquoi ?
+  ideas:
+    - { idea: "Le métier (ich möchte … werden)", hint: "Ich möchte Ingenieur werden", keywords: [mochte, möchte, werden, will, beruf, ingenieur, arzt, arztin, ärztin, lehrer, architekt, pilot, tierarzt, informatiker] }
+    - { idea: "Une raison", hint: "weil…", keywords: [weil, denn] }
+  pass: 2
+  model: "Ich möchte später Ingenieur werden, weil ich Mathe und Physik liebe."
+- key: dq-sommer
+  category: zukunft
+  question: Was machst du nächsten Sommer?
+  fr: Que fais-tu l'été prochain ? (projets)
+  ideas:
+    - { idea: "Un projet", hint: "Ich fahre… / Ich werde…", keywords: [fahre, fliege, gehe, besuche, werde, mochte, möchte, will, plane, mache] }
+    - { idea: "Où / avec qui / quand", hint: "im Juli, mit meiner Familie, nach…", keywords: [juli, august, juni, sommer, mit, nach, in die, familie, freunden] }
+  pass: 2
+  model: "Nächsten Sommer fahre ich mit meiner Familie nach Spanien. Im August möchte ich einen Sprachkurs in Deutschland machen."
+- key: dq-stadt
+  category: ferien
+  question: Was kann man in deiner Stadt machen?
+  fr: Que peut-on faire dans ta ville ?
+  ideas:
+    - { idea: "Lieux / activités", hint: "Es gibt… / Man kann…", keywords: [es gibt, man kann, kino, park, see, schwimmbad, geschafte, geschäfte, museum, stadion, cafe, café, konzert] }
+    - { idea: "Ton avis", hint: "Ich finde… weil…", keywords: [finde, toll, langweilig, schon, schön, weil, viel, nichts] }
+  pass: 2
+  model: "In Lausanne gibt es viele Sachen: Man kann im See schwimmen, ins Kino gehen oder Freunde im Park treffen. Ich finde die Stadt toll."

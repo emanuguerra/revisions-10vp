@@ -34,7 +34,7 @@ def grade(text: str, ideas: list[dict]) -> Grade:
     t = norm(text)
     found, missing = [], []
     for idea in ideas:
-        hit = any(" " + norm(k).strip() in t for k in idea["keywords"])
+        hit = any(" " + norm(str(k)).strip() in t for k in idea["keywords"])
         (found if hit else missing).append(idea)
     return Grade(found, missing, sum(i.get("points", 1) for i in found), sum(i.get("points", 1) for i in ideas))
 

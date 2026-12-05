@@ -271,3 +271,28 @@ def test_counting_explanations_reach_the_answer():
     assert count(["5A", "5B", "5C", "6A", "6B"], lambda a: a["Z"].endswith("A") and a["U"].endswith("A")
                  and not _adjacent(a["G"], a["Z"])) == 8
     assert len(_walks(6)) == 20 and sum(map(_ruined, _walks(6))) == 15
+
+
+def test_oral_units():
+    """Speaking units: keywords are words (no YAML true/false), every model answer passes its own
+    ideas, an off-topic answer does not, and the turns of a role-play follow each other."""
+    from app.rubric import grade, words
+    for slug in ("anglais-oral", "allemand-oral"):
+        unit = next(u for u in UNITS if u["slug"] == slug)
+        items = unit["items"]
+        checks = [(x, x["model"]) for k in ("oral", "theme") for x in items[k]]
+        checks += [(t, t["model"]) for c in items["roleplay"] for t in c["turns"]]
+        for x, model in checks:
+            assert all(isinstance(k, str) for i in x["ideas"] for k in i["keywords"]), x["ideas"]
+            need = x.get("pass", max(1, (len(x["ideas"]) + 1) // 2))
+            assert grade(model, x["ideas"]).score >= need, model
+            assert grade("Sorry, ich weiß nicht. No idea, sorry.", x["ideas"]).score < need or need == 1, model
+        assert all(words(x["model"]) >= 25 for x in items["theme"])
+        ex = next(e for e in unit["exercises"] if e["key"] == "roleplay")
+        ctx = ctx_for(unit, ex, 0, 1)
+        g = GENERATORS["oral.roleplay"](ctx)
+        card = g.item_key.split(":")[0]
+        for turn in range(1, 4):
+            ctx.exclude.add(g.item_key)
+            g = GENERATORS["oral.roleplay"](ctx)
+            assert g.item_key == f"{card}:{turn}" and g.oral and g.say

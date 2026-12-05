@@ -1,0 +1,63 @@
+slug: allemand-oral
+subject: allemand
+title: "Sprechen: oral TS"
+subtitle: "Entraînement à l'oral (A2) : questions sur toi, jeux de rôle, thèmes. Réponds au micro, réécoute-toi, compare avec un exemple."
+order: 3
+ui_lang: fr
+speech_lang: de-DE
+
+break_videos:
+  - { title: "Mündliche Prüfung A2", search: "mündliche Prüfung A2 Deutsch Beispiel Jugendliche" }
+  - { title: "Redemittel für die mündliche Prüfung", search: "Redemittel mündliche Prüfung A2 Deutsch" }
+
+lessons:
+  - slug: vorbereiten
+    title: "1. Préparer l'oral"
+    blocks:
+      - type: html
+        file: vorbereiten.html
+
+exercises_title: "2. S'entraîner"
+exercises:
+  - key: questions
+    title: Fragen über dich
+    generator: oral.question
+    params: { kind: oral, lesson: vorbereiten }
+  - key: roleplay
+    title: Rollenspiel (Dialog)
+    generator: oral.roleplay
+    params: { lesson: vorbereiten }
+  - key: theme
+    title: Über ein Thema sprechen (1 Minute)
+    generator: oral.question
+    params: { kind: theme, lesson: vorbereiten }
+  - key: phrases
+    title: Nützliche Sätze
+    generator: common.mcq
+    params: { kind: phrase, lesson: vorbereiten }
+
+mission:
+  mode: sequence
+  sequence: [questions, phrases, questions, roleplay, roleplay, roleplay, roleplay, phrases, theme, questions]
+  title: "🎯 Mission : 10 questions"
+  description: "Questions sur toi, un jeu de rôle complet (4 répliques) et un thème. Réponds à voix haute avec le micro (ou écris). +10 points au premier essai, +5 si tu complètes ta réponse."
+  badges:
+    - Weiter üben! Relis la page « Préparer l'oral ».
+    - Gut gesprochen
+    - Sehr gut gesprochen
+    - Sprechprofi
+
+# Mock oral: the order of the real exam (questions, a whole role-play, a topic), one attempt
+exam:
+  title: "📝 Oral blanc (≈ 10 minutes)"
+  description: "Comme à l'oral : 3 questions sur toi, un jeu de rôle complet, un thème d'une minute, 2 questions de fin. Un seul essai, pas d'indice. Astuce : demande à un parent d'écouter et utilise la grille de la page « Préparer l'oral »."
+  sequence: [questions, questions, questions, roleplay, roleplay, roleplay, roleplay, theme, questions, questions]
+
+training: true
+
+scoring:
+  first: 10
+  retry: 5
+  hint_cost: 3
+  streak_bonus: 5
+  streak_from: 3

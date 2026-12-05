@@ -82,6 +82,8 @@ class Generated:
     check: Optional[str] = None       # "expr": compare algebraic expressions, not spellings
     form: Optional[str] = None
     long: bool = False                # written explanation (several lines, graded with a rubric)
+    say: Optional[str] = None         # text the browser reads aloud when the question opens (oral units)
+    oral: bool = False                # answer spoken into the microphone (dictation + recording), or typed
 
     def payload(self) -> dict[str, Any]:
         return {
@@ -94,6 +96,8 @@ class Generated:
             "has_hint": bool(self.hint),
             "max_tries": self.max_tries,
             "long": self.long,
+            "say": self.say,
+            "oral": self.oral,
         }
 
     def solution(self) -> dict[str, Any]:

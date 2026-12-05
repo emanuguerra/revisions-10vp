@@ -1,0 +1,229 @@
+# Role-plays (dialogue part of the oral TS). The app plays the partner, line by line; the student
+# does the task of each turn. In a mission, the turns of one card follow each other.
+kind: roleplay
+items:
+- key: rp-clothes
+  title: In a clothes shop
+  card: "Tu es dans un magasin à Londres. Tu veux acheter un t-shirt pour un ami. Le vendeur ou la vendeuse te parle."
+  partner: Shop assistant
+  turns:
+    - say: "Hello! Can I help you?"
+      task: "Dis bonjour et explique que tu cherches un t-shirt (pour un ami)."
+      ideas:
+        - { idea: "Saluer", hint: "Hello / Hi", keywords: [hello, hi, good morning, good afternoon] }
+        - { idea: "Dire ce que tu cherches", hint: "I'm looking for a T-shirt", keywords: [looking for, i d like, i would like, i want, need, t shirt, tshirt, shirt] }
+      model: "Hello! Yes, please. I'm looking for a T-shirt for my friend."
+    - say: "What size does your friend take?"
+      task: "Donne la taille (medium, large…)."
+      ideas:
+        - { idea: "La taille", hint: "Medium / Large / Small", keywords: [small, medium, large, extra, xl, size] }
+      model: "He takes a medium, I think."
+    - say: "We have this one in blue, red and black."
+      task: "Choisis une couleur et demande le prix."
+      ideas:
+        - { idea: "La couleur", hint: "I'll take the blue one", keywords: [blue, red, black, colour, color, one] }
+        - { idea: "Demander le prix", hint: "How much is it?", keywords: [how much, price, cost] }
+      model: "I'll take the blue one, please. How much is it?"
+    - say: "It's twenty pounds. How would you like to pay?"
+      task: "Dis comment tu paies (carte ou cash), puis remercie et prends congé."
+      ideas:
+        - { idea: "Le paiement", hint: "By card / in cash", keywords: [card, cash, pay, credit] }
+        - { idea: "Remercier / dire au revoir", hint: "Thank you, goodbye", keywords: [thank, thanks, bye, goodbye, have a nice day] }
+      model: "By card, please. Thank you very much. Goodbye!"
+- key: rp-station
+  title: At the train station
+  card: "Tu es à la gare de Londres et tu veux aller à Oxford. Tu parles avec l'employé·e du guichet."
+  partner: Ticket officer
+  turns:
+    - say: "Good morning. Where would you like to go?"
+      task: "Demande un billet pour Oxford."
+      ideas:
+        - { idea: "Demander un billet", hint: "A ticket to Oxford, please", keywords: [ticket, oxford, i d like, i would like, can i have] }
+      model: "Good morning. Can I have a ticket to Oxford, please?"
+    - say: "Single or return?"
+      task: "Dis que tu veux un aller-retour et que tu as 15 ans (tarif jeune ?)."
+      ideas:
+        - { idea: "Aller-retour", hint: "Return, please", keywords: [return, single] }
+        - { idea: "Ton âge / tarif réduit", hint: "I'm fifteen. Is there a student price?", keywords: [fifteen, "15", years old, student, young, child, discount, reduction, cheaper] }
+      model: "A return, please. I'm fifteen, is there a cheaper ticket for young people?"
+    - say: "Yes, that's twelve pounds fifty."
+      task: "Demande à quelle heure part le prochain train et de quel quai."
+      ideas:
+        - { idea: "L'heure du train", hint: "What time is the next train?", keywords: [what time, when, next train, leave, depart] }
+        - { idea: "Le quai", hint: "Which platform?", keywords: [platform, where] }
+      model: "What time is the next train, and which platform does it leave from?"
+    - say: "The next train is at ten fifteen, from platform four."
+      task: "Répète l'information pour vérifier, puis remercie."
+      ideas:
+        - { idea: "Répéter l'heure ou le quai", hint: "Ten fifteen, platform four", keywords: [ten fifteen, 10 15, "10.15", platform four, platform 4, four, "4"] }
+        - { idea: "Remercier", hint: "Thank you", keywords: [thank, thanks] }
+      model: "So, ten fifteen from platform four. Thank you very much!"
+- key: rp-cafe
+  title: In a café
+  card: "Tu es dans un café avec un·e ami·e. Tu commandes à boire et à manger."
+  partner: Waiter
+  turns:
+    - say: "Hi there! Are you ready to order?"
+      task: "Commande une boisson."
+      ideas:
+        - { idea: "Commander poliment", hint: "I'd like… / Can I have…, please", keywords: [i d like, i would like, can i have, could i have, i ll have, please] }
+        - { idea: "Une boisson", hint: "an orange juice, a hot chocolate…", keywords: [juice, water, tea, coffee, chocolate, coke, cola, lemonade, milkshake, drink, smoothie] }
+      model: "Yes, I'd like a hot chocolate, please."
+    - say: "Would you like something to eat?"
+      task: "Demande ce qu'il y a comme gâteaux ou sandwichs."
+      ideas:
+        - { idea: "Poser une question sur le menu", hint: "What kind of cakes do you have?", keywords: [what, which, do you have, have you got, kind of, any] }
+        - { idea: "Gâteau ou sandwich", hint: "cakes / sandwiches", keywords: [cake, sandwich, muffin, cookie, food, eat] }
+      model: "Yes, what kind of cakes do you have?"
+    - say: "We have chocolate cake, carrot cake and blueberry muffins."
+      task: "Choisis quelque chose et dis pourquoi (ce que tu aimes)."
+      ideas:
+        - { idea: "Ton choix", hint: "I'll take the chocolate cake", keywords: [chocolate, carrot, blueberry, muffin, cake, i ll take, i ll have, i d like] }
+        - { idea: "Une raison ou un goût", hint: "I love chocolate", keywords: [because, love, like, favourite, don t like] }
+      model: "I'll have the chocolate cake, because I love chocolate."
+    - say: "Here you are. Anything else?"
+      task: "Dis non merci et demande l'addition."
+      ideas:
+        - { idea: "Refuser poliment", hint: "No, thank you", keywords: [no thank, no thanks, that s all, nothing] }
+        - { idea: "Demander l'addition", hint: "Can we have the bill, please?", keywords: [bill, check, pay, how much] }
+      model: "No, thank you, that's all. Can we have the bill, please?"
+- key: rp-invite
+  title: Planning the weekend
+  card: "Tu téléphones à un·e ami·e anglais·e pour organiser une sortie samedi."
+  partner: Your friend Sam
+  turns:
+    - say: "Hi! What's up?"
+      task: "Salue et propose une activité pour samedi."
+      ideas:
+        - { idea: "Saluer", hint: "Hi Sam!", keywords: [hi, hello, hey] }
+        - { idea: "Proposer", hint: "Do you want to… / Shall we… / Let's…", keywords: [do you want, would you like, shall we, let s, how about, what about, why don t we] }
+      model: "Hi Sam! Do you want to go to the cinema on Saturday?"
+    - say: "Hmm, I'm not sure. What film?"
+      task: "Dis quel film (ou quel genre) et pourquoi il est bien."
+      ideas:
+        - { idea: "Le film ou le genre", hint: "It's a comedy / an action film…", keywords: [film, movie, comedy, action, horror, called, new, marvel, animated] }
+        - { idea: "Une raison", hint: "It's supposed to be very funny", keywords: [because, funny, good, great, exciting, everybody, reviews, i heard] }
+      model: "There's a new comedy. My brother saw it and he said it's really funny."
+    - say: "OK, sounds good! What time?"
+      task: "Propose une heure et un lieu de rendez-vous."
+      ideas:
+        - { idea: "Une heure", hint: "at three o'clock", keywords: [o clock, pm, afternoon, evening, half past, quarter, "2", "3", "4", "5", "6", "7", "8", two, three, four, five, six, seven, eight] }
+        - { idea: "Un lieu", hint: "Let's meet at the station / in front of…", keywords: [meet, in front of, at the, station, cinema, bus stop, my house, outside] }
+      model: "The film starts at four. Let's meet in front of the cinema at half past three."
+    - say: "Perfect. Should I bring anything?"
+      task: "Réponds (argent, carte d'étudiant…) et dis au revoir."
+      ideas:
+        - { idea: "Répondre", hint: "Just bring some money", keywords: [bring, money, card, ticket, nothing, just, phone] }
+        - { idea: "Prendre congé", hint: "See you on Saturday!", keywords: [see you, bye, goodbye, later] }
+      model: "Just bring some money for popcorn. See you on Saturday, bye!"
+- key: rp-way
+  title: Asking the way
+  card: "Tu es touriste à Brighton. Tu cherches la plage et tu demandes ton chemin à un passant."
+  partner: Passer-by
+  turns:
+    - say: "Yes? Can I help you?"
+      task: "Excuse-toi poliment et demande où est la plage."
+      ideas:
+        - { idea: "Formule de politesse", hint: "Excuse me…", keywords: [excuse me, sorry, please] }
+        - { idea: "Demander le chemin", hint: "Where is the beach? / How do I get to…?", keywords: [where is, where s, how do i get, how can i get, way to, the beach, beach] }
+      model: "Excuse me, can you tell me how to get to the beach, please?"
+    - say: "Go straight on, then take the second street on the left."
+      task: "Tu n'as pas tout compris : demande de répéter plus lentement."
+      ideas:
+        - { idea: "Demander de répéter", hint: "Could you repeat that, please? / more slowly", keywords: [repeat, again, slowly, slower, sorry, pardon, didn t understand, don t understand] }
+      model: "Sorry, could you repeat that more slowly, please?"
+    - say: "Of course. Straight on, and the second street on the left."
+      task: "Demande si c'est loin et si tu peux y aller à pied."
+      ideas:
+        - { idea: "Loin ?", hint: "Is it far?", keywords: [far, how long, minutes, close, near] }
+        - { idea: "À pied ?", hint: "Can I walk there?", keywords: [walk, on foot, bus, by] }
+      model: "Is it far? Can I walk there?"
+    - say: "No, it's only five minutes on foot."
+      task: "Remercie et souhaite une bonne journée."
+      ideas:
+        - { idea: "Remercier", hint: "Thanks a lot", keywords: [thank, thanks] }
+        - { idea: "Bonne journée", hint: "Have a nice day!", keywords: [nice day, good day, bye, goodbye] }
+      model: "Great, thanks a lot! Have a nice day!"
+- key: rp-doctor
+  title: At the doctor's
+  card: "Pendant un séjour linguistique en Angleterre, tu es malade et tu vas chez le médecin."
+  partner: Doctor
+  turns:
+    - say: "Hello, come in. What's the matter?"
+      task: "Dis que tu ne te sens pas bien et où tu as mal."
+      ideas:
+        - { idea: "Ne pas se sentir bien", hint: "I don't feel well / I'm ill", keywords: [don t feel, not feel, feel ill, i m ill, sick, not well, unwell] }
+        - { idea: "Où tu as mal", hint: "I have a headache / my throat hurts", keywords: [headache, stomach, throat, ache, hurts, pain, temperature, fever, cough, cold] }
+      model: "Hello. I don't feel well. I have a headache and a sore throat."
+    - say: "I see. Since when have you felt like this?"
+      task: "Dis depuis quand (depuis hier, depuis deux jours…)."
+      ideas:
+        - { idea: "Depuis quand", hint: "Since yesterday / for two days", keywords: [since, for, yesterday, days, this morning, last night, week, ago] }
+      model: "Since yesterday evening. I've felt bad for two days."
+    - say: "Do you have a temperature?"
+      task: "Réponds et ajoute un autre symptôme (fatigue, toux…)."
+      ideas:
+        - { idea: "Répondre oui / non", hint: "Yes, I think so / No, I don't", keywords: ["yes", "no", i think, a bit, degrees, i don t, i do] }
+        - { idea: "Un autre symptôme", hint: "I'm very tired / I cough", keywords: [tired, cough, cold, sneeze, hungry, sleep, dizzy, runny] }
+      model: "Yes, a little, about thirty-eight degrees. And I'm very tired."
+    - say: "Take this medicine twice a day and stay in bed for two days."
+      task: "Demande si tu peux aller à l'école demain, puis remercie."
+      ideas:
+        - { idea: "Poser la question", hint: "Can I go to school tomorrow?", keywords: [can i, may i, school, tomorrow, class] }
+        - { idea: "Remercier", hint: "Thank you, doctor", keywords: [thank, thanks] }
+      model: "Can I go to school tomorrow? Thank you very much, doctor."
+- key: rp-summer-job
+  title: Interview for a summer job
+  card: "Tu postules pour un job d'été dans un camp de vacances anglais. La directrice te pose des questions."
+  partner: Camp manager
+  turns:
+    - say: "Hello, thank you for coming. Can you tell me a bit about yourself?"
+      task: "Présente-toi (nom, âge, où tu habites)."
+      ideas:
+        - { idea: "Nom", hint: "My name is…", keywords: [my name, i m, i am] }
+        - { idea: "Âge et lieu", hint: "I'm 15, I live in…", keywords: [years old, fifteen, "15", live, from, switzerland, lausanne] }
+      model: "Hello. My name is Mia, I'm fifteen and I live in Lausanne, in Switzerland."
+    - say: "Why do you want to work at our camp?"
+      task: "Donne une raison (enfants, anglais, expérience)."
+      ideas:
+        - { idea: "Une raison", hint: "because… / I want to…", keywords: [because, i want, i d like, improve, practise, practice, experience, love, like] }
+        - { idea: "Le contenu (enfants, anglais, sport…)", hint: "I love working with children", keywords: [children, kids, english, sport, outdoor, nature, people] }
+      model: "Because I love working with children and I want to improve my English."
+    - say: "What are you good at?"
+      task: "Dis deux choses que tu sais bien faire."
+      ideas:
+        - { idea: "Une compétence", hint: "I'm good at… / I can…", keywords: [good at, i can, able to, swim, football, sport, music, guitar, draw, organise, patient, languages, french, german] }
+        - { idea: "Un exemple ou un détail", hint: "I play in a team / I babysit my cousins", keywords: [team, club, babysit, cousin, brother, sister, years, every week, play] }
+      model: "I'm good at swimming and I can play the guitar. I often babysit my little cousins."
+    - say: "Great. Do you have any questions for me?"
+      task: "Pose une question (horaires, salaire, logement…)."
+      ideas:
+        - { idea: "Une vraie question", hint: "What are the working hours? / How much…? / Where will I sleep?", keywords: [what, how much, how many, when, where, do i, will i, is there, hours, pay, money, sleep, room, start] }
+      model: "Yes, what are the working hours, and where will I sleep?"
+- key: rp-lost
+  title: Lost property
+  card: "Tu as perdu ton sac dans le bus à Londres. Tu vas au bureau des objets trouvés."
+  partner: Officer
+  turns:
+    - say: "Good afternoon. How can I help you?"
+      task: "Explique que tu as perdu ton sac."
+      ideas:
+        - { idea: "Dire ce que tu as perdu (passé)", hint: "I lost my bag / I've lost…", keywords: [lost, left, forgot, bag, backpack, rucksack] }
+      model: "Good afternoon. I lost my bag on the bus this morning."
+    - say: "Can you describe it?"
+      task: "Décris le sac (couleur, taille, matière)."
+      ideas:
+        - { idea: "La couleur", hint: "It's black…", keywords: [black, blue, red, green, grey, gray, white, brown, pink, yellow, orange, colour] }
+        - { idea: "Taille ou matière", hint: "big, small, leather…", keywords: [big, small, large, medium, leather, cotton, plastic, with, pocket, logo] }
+      model: "It's a big black backpack with a red logo."
+    - say: "What was in it?"
+      task: "Dis ce qu'il y avait dedans (deux objets)."
+      ideas:
+        - { idea: "Des objets", hint: "There was my wallet, my keys…", keywords: [wallet, purse, keys, phone, book, laptop, glasses, jacket, money, passport, there was, there were] }
+      model: "There was my wallet, my keys and a French book."
+    - say: "Let me check… Yes, we have a black backpack here! Is this it?"
+      task: "Réagis avec joie et remercie."
+      ideas:
+        - { idea: "Réagir", hint: "Yes, that's it! Great!", keywords: ["yes", that s it, that s mine, great, amazing, fantastic, perfect, wow] }
+        - { idea: "Remercier", hint: "Thank you so much!", keywords: [thank, thanks] }
+      model: "Yes, that's it! Fantastic, thank you so much!"

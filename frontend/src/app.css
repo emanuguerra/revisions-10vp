@@ -236,6 +236,15 @@ a { color: var(--accent); }
 }
 .typein.long textarea:focus { outline: none; border-color: var(--accent); }
 .typein.long .row { justify-content: space-between; align-items: center; }
+/* oral units: microphone, examiner question, role-play lines */
+.mic { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.mic audio { height: 36px; max-width: 100%; }
+.mic-live { font-style: italic; color: var(--muted, #667); }
+.btn.rec { background: #c2352b; border-color: #c2352b; color: #fff; animation: recpulse 1.2s ease-in-out infinite; }
+@keyframes recpulse { 50% { opacity: .75; } }
+.oral-q { font-size: 1.1rem; margin: 6px 0; }
+.dlg { margin: 4px 0; font-size: .95rem; }
+.mprompt > .btn.small { margin-top: 8px; }
 
 /* TS rehearsal */
 .mission.exam { border: 2px solid var(--marker); }

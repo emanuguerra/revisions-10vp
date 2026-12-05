@@ -79,6 +79,8 @@ export interface Question {
   eliminated: (number | string)[]; status: "open" | "correct" | "wrong"; position: number | null;
   answers: string[];               // the student's checked answers, in order
   long?: boolean;                  // a written explanation: multi-line box, graded with expected ideas
+  say?: string | null;             // read aloud when the question opens (oral units)
+  oral?: boolean;                  // spoken answer: microphone (dictation + recording) or typed
   result: AnswerResult | null;     // correction, once the question is finished
 }
 

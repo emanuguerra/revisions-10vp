@@ -1,0 +1,68 @@
+# Phrases utiles pour l'oral (QCM).
+kind: phrase
+items:
+- key: dp-wiederholen
+  question: "Tu n'as pas compris l'examinateur. Que dis-tu ?"
+  answer: "Entschuldigung, können Sie das bitte wiederholen?"
+  wrong: ["Wiederholen!", "Ich weiß nicht.", "Was willst du?"]
+  why: "« Können Sie das bitte wiederholen? » ou « Langsamer, bitte. » (Sie : forme polie pour l'examinateur)."
+- key: dp-wort
+  question: "Tu ne connais pas un mot. Que dis-tu ?"
+  answer: "Ich weiß das Wort nicht, aber man braucht das, um…"
+  wrong: ["Ich kann nicht.", "Nächste Frage.", "Euh… (silence)"]
+  why: "Explique avec d'autres mots : « Das ist ein Ding / ein Ort, wo… »."
+- key: dp-zeit
+  question: "Tu as besoin de réfléchir quelques secondes :"
+  answer: "Moment, ich überlege…"
+  wrong: ["Stopp!", "Warte du!", "Euh… euh…"]
+  why: "« Moment, ich überlege… », « Also… », « Gute Frage! » : tu gagnes du temps en allemand."
+- key: dp-meinung
+  question: "Pour donner ton avis, tu dis :"
+  answer: "Ich finde, dass Mode wichtig ist."
+  wrong: ["Ich finde, dass Mode ist wichtig.", "Ich bin einverstanden, Mode wichtig.", "Für mich, ist Mode wichtig ist."]
+  why: "Après « dass » et « weil », le verbe conjugué va à la FIN : …, dass Mode wichtig ist."
+- key: dp-weil
+  question: "Quelle phrase est correcte ?"
+  answer: "Ich spiele gern Fußball, weil das Spaß macht."
+  wrong: ["Ich spiele gern Fußball, weil das macht Spaß.", "Ich spiele gern Fußball, weil macht das Spaß.", "Ich spiele gern Fußball, denn das Spaß macht."]
+  why: "« weil » envoie le verbe à la fin (weil das Spaß macht). Avec « denn », l'ordre reste normal (denn das macht Spaß)."
+- key: dp-verbzweit
+  question: "Quelle phrase respecte la place du verbe ?"
+  answer: "Am Samstag spiele ich Tennis."
+  wrong: ["Am Samstag ich spiele Tennis.", "Am Samstag ich Tennis spiele.", "Ich am Samstag spiele Tennis."]
+  why: "Le verbe conjugué est toujours en 2e position : Am Samstag (1) spiele (2) ich Tennis."
+- key: dp-perfekt
+  question: "Pour raconter ton week-end passé :"
+  answer: "Ich bin ins Kino gegangen."
+  wrong: ["Ich habe ins Kino gegangen.", "Ich bin ins Kino gegeht.", "Ich gehe ins Kino gestern."]
+  why: "Passé composé (Perfekt) : haben/sein + participe à la fin. Déplacement (gehen, fahren) : avec « sein »."
+- key: dp-vorschlag
+  question: "Tu proposes une activité à un·e ami·e :"
+  answer: "Hast du Lust, ins Kino zu gehen?"
+  wrong: ["Hast du Lust ins Kino gehen du?", "Du willst Kino?", "Gehst du Kino mit mir, nein?"]
+  why: "« Hast du Lust, … zu + infinitif? », « Wollen wir…? », « Wir können… »."
+- key: dp-zustimmen
+  question: "Tu es d'accord avec la proposition :"
+  answer: "Gute Idee! Das machen wir."
+  wrong: ["Ich bin d'accord.", "Ja, gut Idee mache.", "Das ist einverstanden."]
+  why: "« Gute Idee! », « Einverstanden! », « Gern! », « Super! »."
+- key: dp-ablehnen
+  question: "Tu n'es pas d'accord, poliment :"
+  answer: "Hmm, ich weiß nicht. Wie wäre es mit Schwimmen?"
+  wrong: ["Nein. Schlecht.", "Das ist dumm.", "Ich nicht will."]
+  why: "Dis que tu hésites et propose autre chose : « Wie wäre es mit…? », « Lieber… »."
+- key: dp-moechte
+  question: "Pour un souhait (le métier de tes rêves) :"
+  answer: "Ich möchte Ingenieur werden."
+  wrong: ["Ich möchte werden Ingenieur.", "Ich werde möchte Ingenieur.", "Ich möchte ein Ingenieur sein werden."]
+  why: "« Ich möchte + … + infinitif à la fin » : Ich möchte Ingenieur werden (pas d'article devant le métier)."
+- key: dp-zurueckfragen
+  question: "L'examinateur demande : « Spielst du ein Instrument? » Tu réponds et tu relances :"
+  answer: "Ja, ich spiele Gitarre. Und Sie, spielen Sie ein Instrument?"
+  wrong: ["Ja.", "Ja, ich spiele.", "Gitarre ja ja."]
+  why: "Phrase complète + question en retour : c'est de l'interaction, et ça rapporte des points."
+- key: dp-ende
+  question: "À la fin de l'oral, tu dis :"
+  answer: "Danke schön. Auf Wiedersehen!"
+  wrong: ["Fertig!", "Tschüss du!", "Ciao, das war's."]
+  why: "Avec l'examinateur : « Danke schön, auf Wiedersehen! » (« Tschüss » est pour les amis)."

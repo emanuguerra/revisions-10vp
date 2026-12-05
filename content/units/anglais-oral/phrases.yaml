@@ -1,0 +1,68 @@
+# Useful phrases to keep a conversation going (multiple choice, common.mcq).
+kind: phrase
+items:
+- key: p-repeat
+  question: "Tu n'as pas compris la question de l'examinateur. Que dis-tu ?"
+  answer: "Sorry, could you repeat that, please?"
+  wrong: ["Repeat!", "I don't know.", "What do you want?"]
+  why: "« Sorry, could you repeat that, please? » ou « Could you say that again more slowly? » : poli et naturel."
+- key: p-word
+  question: "Tu ne connais pas un mot. Que dis-tu ?"
+  answer: "I don't know the word in English, but it's a thing you use to…"
+  wrong: ["I can't say it.", "Next question, please.", "It's a … (silence)"]
+  why: "Explique le mot avec d'autres mots : « it's a thing / a place / a person that… ». C'est une vraie compétence orale."
+- key: p-time
+  question: "Tu as besoin de quelques secondes pour réfléchir. Que dis-tu ?"
+  answer: "Well, let me think…"
+  wrong: ["Wait!", "Stop.", "Euh… euh… euh…"]
+  why: "« Well, let me think… », « That's a good question… » : tu gagnes du temps en restant en anglais."
+- key: p-opinion
+  question: "Pour donner ton avis, tu commences par :"
+  answer: "In my opinion,…"
+  wrong: ["In my opinion of,…", "For me it's my opinion that…", "I am agree that…"]
+  why: "« In my opinion… », « I think (that)… », « For me,… ». Attention : on dit « I agree », jamais « I am agree »."
+- key: p-agree
+  question: "Ton partenaire dit : « Let's go to the cinema! » Tu es d'accord :"
+  answer: "Good idea! Let's do that."
+  wrong: ["I am agree.", "Yes, it's agree.", "OK for me it's good the idea."]
+  why: "« Good idea! », « Sounds great! », « Why not? »."
+- key: p-disagree
+  question: "Tu n'es pas d'accord avec une proposition, poliment :"
+  answer: "I'm not sure. What about going to the park instead?"
+  wrong: ["No. Bad idea.", "I don't agree you.", "It's stupid."]
+  why: "Dis que tu n'es pas sûr·e et propose autre chose : « What about…? », « Why don't we…? »."
+- key: p-suggest
+  question: "Tu proposes une activité à ton ami·e :"
+  answer: "Why don't we play tennis on Saturday?"
+  wrong: ["Why we don't play tennis on Saturday?", "Do we play tennis Saturday?", "We play tennis on Saturday, no?"]
+  why: "« Why don't we…? », « Shall we…? », « Let's…! », « How about playing…? »."
+- key: p-because
+  question: "Comment justifier ton avis ?"
+  answer: "I like it because it's relaxing."
+  wrong: ["I like it why it's relaxing.", "I like it for it's relaxing.", "I like it, relaxing because."]
+  why: "« because + phrase » : I like it because it's relaxing. Donner une raison rapporte des points."
+- key: p-ask-back
+  question: "L'examinateur te demande : « Do you like sport? » Tu réponds et relances la conversation :"
+  answer: "Yes, I love football. And you, do you like sport?"
+  wrong: ["Yes.", "Yes, I like.", "Sport? Yes yes."]
+  why: "Réponds par une phrase complète, puis pose une question en retour (« And you? ») : c'est de l'interaction."
+- key: p-past
+  question: "Quelle phrase est correcte pour parler du week-end passé ?"
+  answer: "Last weekend I went to the mountains."
+  wrong: ["Last weekend I go to the mountains.", "Last weekend I have gone to the mountains.", "Last weekend I am going to the mountains."]
+  why: "Avec « last weekend, yesterday, ago », on utilise le simple past : went, played, saw."
+- key: p-future
+  question: "Quelle phrase parle d'un projet futur ?"
+  answer: "Next summer I'm going to visit London."
+  wrong: ["Next summer I visited London.", "Next summer I visit London yesterday.", "Next summer I have visit London."]
+  why: "Projet : « I'm going to + verbe ». Prédiction ou décision : « I will (I'll) + verbe »."
+- key: p-would
+  question: "Pour un souhait (le métier de tes rêves), tu dis :"
+  answer: "I would like to be a pilot."
+  wrong: ["I would like be a pilot.", "I like to be a pilot later.", "I would to be a pilot."]
+  why: "« I would like to + verbe » (I'd like to be…). N'oublie pas « to » et l'article « a / an » devant le métier."
+- key: p-end
+  question: "À la fin de l'oral, tu dis :"
+  answer: "Thank you. Goodbye!"
+  wrong: ["Finished!", "That's all, ciao.", "OK bye bye."]
+  why: "Un « Thank you, goodbye » laisse une bonne impression."

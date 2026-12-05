@@ -1,0 +1,76 @@
+# Topic cards: talk for about a minute (part 3 of the oral). `prompts` are read aloud with the title.
+kind: theme
+items:
+- key: t-free-time
+  question: My free time
+  prompts: ["What do you do in your free time?", "How often and with whom?", "What did you do last weekend?", "What would you like to try one day?"]
+  ideas:
+    - { idea: "Des activités", hint: "I play… I go…", keywords: [play, go, watch, read, listen, meet, swim, ride, dance, train, games, music] }
+    - { idea: "Fréquence ou avec qui", hint: "twice a week, with my friends", keywords: [every, often, usually, sometimes, weekend, times a week, twice, once, with] }
+    - { idea: "Le week-end passé (passé)", hint: "Last weekend I went…", keywords: [last, went, played, watched, visited, saw, met, was] }
+    - { idea: "Un souhait (would like)", hint: "One day I'd like to try…", keywords: [would like, i d like, one day, want to try, dream, hope] }
+    - { idea: "Un avis avec une raison", hint: "because…", keywords: [because, love, enjoy, fun, relax, favourite] }
+  pass: 3
+  model: "In my free time I play basketball in a club. I train twice a week with my team and we have matches on Saturdays. Last weekend we played against Morges and we won! I also like reading manga because it's relaxing. One day I'd like to try surfing, because it looks amazing."
+- key: t-school
+  question: My school
+  prompts: ["Describe your school.", "What subjects do you like or not like?", "What do you do at lunchtime?", "What would you change at your school?"]
+  ideas:
+    - { idea: "Décrire l'école", hint: "My school is big, there are…", keywords: [school, big, small, there is, there are, pupils, students, building, classroom, gym, canteen] }
+    - { idea: "Branches et avis", hint: "I like maths, I don't like…", keywords: [maths, english, german, french, science, history, geography, sport, music, art, subject, like, don t like] }
+    - { idea: "Midi", hint: "At lunchtime I…", keywords: [lunch, canteen, eat, sandwich, home, friends, break] }
+    - { idea: "Un changement (would)", hint: "I would…", keywords: [would, i d like, change, more, less, later] }
+    - { idea: "Une raison", hint: "because…", keywords: [because, cause, since] }
+  pass: 3
+  model: "My school is quite big, there are about six hundred pupils. I like maths and science, but I don't like German very much because the grammar is difficult. At lunchtime I eat at the canteen with my friends. If I could change something, I would have more sport, because we only have three lessons a week."
+- key: t-holidays
+  question: Holidays
+  prompts: ["Where did you go on your last holidays?", "What did you do there?", "Do you prefer the mountains or the sea? Why?", "Where would you like to go next year?"]
+  ideas:
+    - { idea: "Où (passé)", hint: "I went to…", keywords: [went, stayed, were, was, visited] }
+    - { idea: "Activités (passé)", hint: "We swam, we visited…", keywords: [swam, visited, played, walked, skied, ate, saw, did, hiked] }
+    - { idea: "Préférence montagne / mer", hint: "I prefer… because…", keywords: [prefer, mountains, sea, beach, rather, better] }
+    - { idea: "Un projet ou un souhait", hint: "Next year I'd like to…", keywords: [next year, would like, i d like, going to, will, want to] }
+    - { idea: "Une raison", hint: "because…", keywords: [because, cause, since] }
+  pass: 3
+  model: "Last summer I went to Spain with my family. We stayed in a small hotel near the beach. We swam every day and visited Barcelona. I prefer the sea because I love swimming and the weather is warm. Next year I'd like to go to London to practise my English."
+- key: t-dream-job
+  question: My future and my dream job
+  prompts: ["What job would you like to do?", "Why?", "What do you need to do to get this job?", "Where would you like to live and work?"]
+  ideas:
+    - { idea: "Le métier", hint: "I'd like to be…", keywords: [would like to be, i d like to be, want to be, become, be a, be an, work as, job] }
+    - { idea: "Raison", hint: "because…", keywords: [because, cause, love, interested, help, money] }
+    - { idea: "Formation", hint: "I need to study…", keywords: [study, university, gymnase, apprenticeship, school, need to, have to, learn] }
+    - { idea: "Où vivre / travailler", hint: "I'd like to live in…", keywords: [live, work in, city, country, abroad, switzerland, geneva, lausanne, london, usa] }
+  pass: 3
+  model: "I would like to be a vet because I love animals and I want to help them. To become a vet, I need to go to the gymnase and then study for many years at university. Later I would like to live in the countryside and work in a small animal clinic."
+- key: t-healthy
+  question: Healthy living
+  prompts: ["What do you usually eat in a day?", "Do you do any sport?", "How many hours do you sleep?", "What could you do to be healthier?"]
+  ideas:
+    - { idea: "Les repas", hint: "For breakfast I eat…", keywords: [breakfast, lunch, dinner, eat, fruit, vegetables, bread, cereal, pasta, meat, snack] }
+    - { idea: "Le sport", hint: "I play… twice a week", keywords: [sport, play, run, swim, walk, bike, train, gym, football, basketball] }
+    - { idea: "Le sommeil", hint: "I sleep about eight hours", keywords: [sleep, hours, bed, go to bed, wake up, get up] }
+    - { idea: "Une amélioration (could / should)", hint: "I should eat less sugar…", keywords: [could, should, more, less, try, better, stop] }
+  pass: 3
+  model: "For breakfast I usually eat cereal with milk, and at lunch I eat at the canteen. I play football twice a week and I walk to school. I sleep about seven hours, which is not enough. To be healthier, I should go to bed earlier and eat fewer sweets."
+- key: t-town
+  question: My town
+  prompts: ["Where do you live?", "What can you do there?", "What do you like and dislike about it?", "What would you add for young people?"]
+  ideas:
+    - { idea: "Où", hint: "I live in…", keywords: [i live, live in, town, village, city, near] }
+    - { idea: "Activités / lieux", hint: "There is… you can…", keywords: [there is, there are, you can, cinema, park, lake, pool, shop, museum, stadium] }
+    - { idea: "Aimer / ne pas aimer", hint: "I like… I don't like…", keywords: [like, love, don t like, dislike, hate, noisy, quiet, expensive, beautiful] }
+    - { idea: "Un ajout (would)", hint: "I would add a skate park…", keywords: [would, i d, add, build, more, should] }
+  pass: 3
+  model: "I live in Renens, near Lausanne. There is a cinema, a swimming pool and lots of shops. I like it because my friends live near me, but I don't like the traffic. I would add a big skate park for young people."
+- key: t-friends-family
+  question: Family and friends
+  prompts: ["Who is in your family?", "Describe one person in your family.", "Who is your best friend and what do you do together?", "What makes a good friend?"]
+  ideas:
+    - { idea: "La famille", hint: "There are four people…", keywords: [mother, mum, father, dad, brother, sister, parents, family, grand] }
+    - { idea: "Décrire une personne", hint: "She is tall, funny…", keywords: [tall, short, hair, eyes, funny, kind, nice, strict, years old, works] }
+    - { idea: "L'ami·e et les activités", hint: "We play… together", keywords: [best friend, together, we, play, go, meet] }
+    - { idea: "Un bon ami (avis)", hint: "A good friend is someone who…", keywords: [good friend, someone who, a friend, honest, help, listen, trust, loyal, funny] }
+  pass: 3
+  model: "There are five people in my family: my parents, my two sisters and me. My older sister is nineteen; she's tall and very funny. My best friend is Lina. We go to the same class and we often go shopping together. For me, a good friend is someone who listens to you and helps you."

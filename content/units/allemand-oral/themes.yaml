@@ -1,0 +1,66 @@
+# Cartes thème : parler environ une minute (3e partie de l'oral).
+kind: theme
+items:
+- key: dt-freizeit
+  question: Meine Freizeit
+  prompts: ["Was machst du in deiner Freizeit?", "Wie oft und mit wem?", "Was hast du letztes Wochenende gemacht?", "Was möchtest du einmal ausprobieren?"]
+  ideas:
+    - { idea: "Des activités", hint: "Ich spiele… / Ich gehe…", keywords: [spiele, gehe, lese, hore, höre, treffe, schwimme, fahre, tanze, trainiere, musik, fussball, fußball] }
+    - { idea: "Fréquence / avec qui", hint: "zweimal pro Woche, mit meinen Freunden", keywords: [jeden, oft, manchmal, am wochenende, mal pro woche, zweimal, einmal, mit] }
+    - { idea: "Le week-end passé (Perfekt)", hint: "Ich habe… gespielt / Ich bin… gegangen", keywords: [habe, bin, gespielt, gemacht, gesehen, gegangen, gefahren, getroffen, war] }
+    - { idea: "Un souhait (möchte)", hint: "Ich möchte einmal… ausprobieren", keywords: [mochte, möchte, einmal, ausprobieren, will, traum] }
+    - { idea: "Avis + raison", hint: "…gern, weil…", keywords: [weil, gern, macht spass, macht spaß, toll, liebe] }
+  pass: 3
+  model: "In meiner Freizeit spiele ich Basketball in einem Klub. Ich trainiere zweimal pro Woche mit meiner Mannschaft. Letztes Wochenende haben wir ein Spiel gespielt und gewonnen! Ich lese auch gern Mangas, weil das entspannend ist. Ich möchte einmal Surfen ausprobieren."
+- key: dt-schule
+  question: Meine Schule
+  prompts: ["Beschreib deine Schule.", "Welche Fächer magst du, welche nicht?", "Was machst du in der Pause?", "Was möchtest du an deiner Schule ändern?"]
+  ideas:
+    - { idea: "Décrire l'école", hint: "Meine Schule ist groß, es gibt…", keywords: [schule, gross, groß, klein, es gibt, schuler, schüler, gebaude, gebäude, klassenzimmer, turnhalle, kantine] }
+    - { idea: "Branches et avis", hint: "Ich mag Mathe, ich mag Deutsch nicht…", keywords: [mathe, deutsch, englisch, franzosisch, französisch, physik, biologie, geschichte, sport, musik, mag, finde] }
+    - { idea: "La pause", hint: "In der Pause…", keywords: [pause, essen, freunde, plaudern, spielen, kantine, sandwich] }
+    - { idea: "Changer (möchte)", hint: "Ich möchte mehr Sport…", keywords: [mochte, möchte, andern, ändern, mehr, weniger, spater, später, wurde, würde] }
+    - { idea: "Une raison", hint: "weil…", keywords: [weil, denn] }
+  pass: 3
+  model: "Meine Schule ist ziemlich groß, es gibt ungefähr sechshundert Schüler. Ich mag Mathe und Physik, aber Deutsch mag ich nicht so, weil die Grammatik schwierig ist. In der Pause plaudere ich mit meinen Freunden. Ich möchte mehr Sport haben, weil wir nur drei Stunden pro Woche haben."
+- key: dt-kleidung
+  question: Kleidung und Mode
+  prompts: ["Was trägst du gern?", "Wo kaufst du deine Kleidung?", "Was hast du zuletzt gekauft?", "Ist Mode für dich wichtig? Warum?"]
+  ideas:
+    - { idea: "Des vêtements", hint: "Ich trage gern Jeans…", keywords: [jeans, hose, pulli, t shirt, hemd, jacke, kleid, rock, schuhe, turnschuhe, hoodie, mutze, mütze] }
+    - { idea: "Où acheter", hint: "online, in der Stadt…", keywords: [online, internet, geschaft, geschäft, laden, stadt, einkaufszentrum, secondhand, flohmarkt] }
+    - { idea: "Un achat (Perfekt)", hint: "Ich habe … gekauft", keywords: [gekauft, habe, letzte, letzten] }
+    - { idea: "Avis sur la mode + raison", hint: "Mode ist (nicht) wichtig, weil…", keywords: [wichtig, egal, weil, finde, meinung] }
+  pass: 3
+  model: "Ich trage gern Jeans, Turnschuhe und einen Hoodie, weil das bequem ist. Ich kaufe meine Kleidung meistens online oder in der Stadt. Letzte Woche habe ich neue Turnschuhe gekauft. Mode ist für mich nicht so wichtig, aber ich mag schöne Farben."
+- key: dt-gefuehle
+  question: Gefühle
+  prompts: ["Wie geht es dir heute?", "Wann bist du froh?", "Wann bist du gestresst oder traurig?", "Was machst du, wenn es dir nicht gut geht?"]
+  ideas:
+    - { idea: "Ton état aujourd'hui", hint: "Mir geht es gut…", keywords: [mir geht, gut, super, schlecht, mude, müde, froh, gestresst, traurig] }
+    - { idea: "Content quand…", hint: "Ich bin froh, wenn…", keywords: [froh, glucklich, glücklich, freue mich, wenn] }
+    - { idea: "Stressé / triste quand…", hint: "Ich bin gestresst, wenn…", keywords: [gestresst, traurig, wutend, wütend, sauer, nervos, nervös, prufung, prüfung, streit] }
+    - { idea: "Ce que tu fais pour aller mieux", hint: "Dann höre ich Musik / rufe einen Freund an", keywords: [dann, hore, höre, musik, rufe, spreche, sport, schlafe, gehe, spazieren, freund] }
+  pass: 3
+  model: "Heute geht es mir gut, weil die Sonne scheint. Ich bin froh, wenn ich Zeit mit meinen Freunden habe. Ich bin gestresst, wenn ich viele Prüfungen habe. Wenn es mir nicht gut geht, höre ich Musik oder ich rufe meine beste Freundin an."
+- key: dt-familie
+  question: Familie und Freunde
+  prompts: ["Wer gehört zu deiner Familie?", "Beschreib eine Person aus deiner Familie.", "Was machst du mit deinen Freunden?", "Was ist für dich ein guter Freund?"]
+  ideas:
+    - { idea: "La famille", hint: "Meine Familie hat vier Personen…", keywords: [mutter, vater, bruder, schwester, eltern, familie, oma, opa, geschwister] }
+    - { idea: "Décrire une personne", hint: "Sie ist groß und lustig…", keywords: [gross, groß, klein, haare, augen, lustig, nett, streng, jahre alt, arbeitet] }
+    - { idea: "Avec les amis", hint: "Wir gehen… zusammen", keywords: [freunde, zusammen, wir, gehen, spielen, treffen] }
+    - { idea: "Un bon ami (avis)", hint: "Ein guter Freund hilft mir…", keywords: [guter freund, gute freundin, hilft, ehrlich, hort zu, hört zu, lustig, vertrauen] }
+  pass: 3
+  model: "Meine Familie hat fünf Personen: meine Eltern, meine zwei Schwestern und ich. Meine ältere Schwester ist neunzehn, sie ist groß und sehr lustig. Mit meinen Freunden gehe ich oft in die Stadt. Ein guter Freund ist ehrlich und hört mir zu."
+- key: dt-ferien
+  question: Ferien
+  prompts: ["Wo warst du in den letzten Ferien?", "Was hast du dort gemacht?", "Berge oder Meer: Was magst du lieber? Warum?", "Wohin möchtest du nächstes Jahr fahren?"]
+  ideas:
+    - { idea: "Où (passé)", hint: "Ich war in… / Ich bin nach… gefahren", keywords: [war, bin, gefahren, geflogen] }
+    - { idea: "Activités (Perfekt)", hint: "Wir haben… besucht", keywords: [habe, haben, geschwommen, besucht, gespielt, gewandert, gegessen, gesehen] }
+    - { idea: "Préférence", hint: "Ich mag lieber das Meer, weil…", keywords: [lieber, berge, meer, strand, besser] }
+    - { idea: "Un projet / souhait", hint: "Nächstes Jahr möchte ich…", keywords: [nachstes jahr, nächstes jahr, mochte, möchte, will, werde] }
+    - { idea: "Une raison", hint: "weil…", keywords: [weil, denn] }
+  pass: 3
+  model: "In den letzten Ferien war ich mit meiner Familie in Spanien. Wir haben Barcelona besucht und ich bin jeden Tag geschwommen. Ich mag lieber das Meer, weil ich gern schwimme. Nächstes Jahr möchte ich nach Berlin fahren."

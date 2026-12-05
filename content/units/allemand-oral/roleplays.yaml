@@ -1,0 +1,230 @@
+# Jeux de rôle (partie dialogue de l'oral). L'app joue le partenaire, réplique par réplique.
+kind: roleplay
+items:
+- key: drp-kleidung
+  title: Im Kleidergeschäft
+  card: "Tu es dans un magasin de vêtements à Zurich. Tu cherches une veste. Le vendeur ou la vendeuse te parle."
+  partner: Verkäufer
+  turns:
+    - say: "Guten Tag! Kann ich dir helfen?"
+      task: "Salue et dis que tu cherches une veste."
+      ideas:
+        - { idea: "Saluer", hint: "Guten Tag / Hallo", keywords: [guten tag, hallo, gruezi, grüezi, gruss gott, guten morgen] }
+        - { idea: "Ce que tu cherches", hint: "Ich suche eine Jacke", keywords: [ich suche, ich mochte, ich möchte, ich brauche, jacke] }
+      model: "Guten Tag! Ja, ich suche eine Jacke."
+    - say: "Welche Größe brauchst du?"
+      task: "Donne ta taille (S, M, L ou un nombre)."
+      ideas:
+        - { idea: "La taille", hint: "Größe M / Ich brauche Größe 38", keywords: [grosse, größe, small, medium, large, "36", "38", "40", "42"] }
+      model: "Ich brauche Größe M, glaube ich."
+    - say: "Wir haben diese Jacke in Schwarz und in Grün."
+      task: "Choisis une couleur et demande si tu peux l'essayer."
+      ideas:
+        - { idea: "La couleur", hint: "Ich nehme die schwarze", keywords: [schwarz, grun, grün, die schwarze, die grune, die grüne, nehme] }
+        - { idea: "Demander à essayer", hint: "Kann ich sie anprobieren?", keywords: [anprobieren, probieren, kann ich, darf ich, umkleide, kabine] }
+      model: "Die schwarze Jacke gefällt mir. Kann ich sie anprobieren?"
+    - say: "Natürlich. Und, passt sie?"
+      task: "Dis qu'elle te va, demande le prix et dis que tu la prends."
+      ideas:
+        - { idea: "Elle te va", hint: "Ja, sie passt gut", keywords: [passt, gefallt, gefällt, super, gut] }
+        - { idea: "Le prix", hint: "Was kostet sie? / Wie viel kostet…", keywords: [was kostet, wie viel, wieviel, preis, kostet] }
+        - { idea: "La prendre", hint: "Ich nehme sie", keywords: [ich nehme, kaufe, nehme sie] }
+      model: "Ja, sie passt sehr gut! Was kostet sie? Dann nehme ich sie."
+- key: drp-leihen
+  title: Etwas leihen
+  card: "Samedi, tu vas à une fête. Tu demandes à un·e ami·e de te prêter quelque chose."
+  partner: Dein Freund Jonas
+  turns:
+    - say: "Hallo! Was ist los?"
+      task: "Salue et dis que tu vas à une fête samedi."
+      ideas:
+        - { idea: "Saluer", hint: "Hallo Jonas!", keywords: [hallo, hi, hey, salut] }
+        - { idea: "La fête", hint: "Am Samstag gehe ich auf eine Party", keywords: [party, fest, geburtstag, samstag, gehe, feier] }
+      model: "Hallo Jonas! Am Samstag gehe ich auf eine Party."
+    - say: "Cool! Und? Brauchst du etwas?"
+      task: "Demande-lui s'il peut te prêter un objet (veste, chemise, enceinte…)."
+      ideas:
+        - { idea: "Demander de prêter", hint: "Kannst du mir … leihen?", keywords: [kannst du, leihen, leihst du, borgen, darf ich, geben] }
+        - { idea: "Un objet", hint: "deine Jacke, dein Hemd, deinen Lautsprecher", keywords: [jacke, hemd, lautsprecher, box, kappe, schuhe, pulli, gurtel, gürtel, uhr, kopfhorer, kopfhörer] }
+      model: "Ja. Kannst du mir deine blaue Jacke leihen?"
+    - say: "Hmm, okay. Aber wann gibst du sie mir zurück?"
+      task: "Dis quand tu la rends (dimanche, lundi à l'école…)."
+      ideas:
+        - { idea: "Quand", hint: "Am Sonntag / Am Montag in der Schule", keywords: [sonntag, montag, morgen, nachste woche, nächste woche, in der schule, am abend] }
+        - { idea: "Rendre", hint: "Ich gebe sie dir zurück", keywords: [zuruck, zurück, bringe, gebe] }
+      model: "Ich gebe sie dir am Montag in der Schule zurück."
+    - say: "Gut, kein Problem. Viel Spaß!"
+      task: "Remercie et propose quelque chose en échange."
+      ideas:
+        - { idea: "Remercier", hint: "Danke! Vielen Dank!", keywords: [danke, merci, vielen dank] }
+        - { idea: "Proposer en échange", hint: "Du kannst auch mein… haben / Ich lade dich ein", keywords: [du kannst, mein, meine, lade dich, einladen, auch, gerne, wenn du willst] }
+      model: "Danke, du bist super! Du kannst auch mal mein Videospiel haben."
+- key: drp-fahrkarte
+  title: Am Bahnhof
+  card: "Tu es à la gare de Berne. Tu veux aller à Bâle et tu parles avec l'employé·e."
+  partner: Bahnangestellte
+  turns:
+    - say: "Guten Tag. Wohin möchtest du fahren?"
+      task: "Demande un billet pour Bâle."
+      ideas:
+        - { idea: "Demander un billet", hint: "Eine Fahrkarte nach Basel, bitte", keywords: [fahrkarte, billett, ticket, nach basel, basel, ich mochte, ich möchte] }
+      model: "Guten Tag. Ich möchte eine Fahrkarte nach Basel, bitte."
+    - say: "Einfach oder hin und zurück?"
+      task: "Dis que tu veux un aller-retour, et que tu as un abonnement demi-tarif."
+      ideas:
+        - { idea: "Aller-retour", hint: "Hin und zurück, bitte", keywords: [hin und zuruck, hin und zurück, retour, einfach] }
+        - { idea: "Demi-tarif", hint: "Ich habe ein Halbtax", keywords: [halbtax, halbtaxabo, abo, ermassigung, ermäßigung, jugend, schuler, schüler] }
+      model: "Hin und zurück, bitte. Ich habe ein Halbtax."
+    - say: "Das macht zwanzig Franken."
+      task: "Demande à quelle heure part le prochain train et de quelle voie."
+      ideas:
+        - { idea: "L'heure", hint: "Wann fährt der nächste Zug?", keywords: [wann, um wie viel uhr, nachste zug, nächste zug, fahrt, fährt, abfahrt] }
+        - { idea: "La voie", hint: "Auf welchem Gleis?", keywords: [gleis, perron, welchem, wo] }
+      model: "Wann fährt der nächste Zug, und auf welchem Gleis?"
+    - say: "Um zehn Uhr fünfzehn, auf Gleis sieben."
+      task: "Répète pour vérifier, paie et remercie."
+      ideas:
+        - { idea: "Répéter", hint: "Um zehn Uhr fünfzehn, Gleis sieben", keywords: [zehn uhr, "10", sieben, gleis] }
+        - { idea: "Payer / remercier", hint: "Mit Karte, bitte. Danke!", keywords: [karte, bar, danke, vielen dank] }
+      model: "Also um zehn Uhr fünfzehn auf Gleis sieben. Ich bezahle mit Karte. Vielen Dank!"
+- key: drp-cafe
+  title: Im Café
+  card: "Tu es dans un café à Vienne avec un·e ami·e. Tu commandes."
+  partner: Kellnerin
+  turns:
+    - say: "Hallo! Was möchtest du trinken?"
+      task: "Commande une boisson poliment."
+      ideas:
+        - { idea: "Commander poliment", hint: "Ich möchte… / Ich hätte gern…, bitte", keywords: [ich mochte, ich möchte, ich hatte gern, ich hätte gern, ich nehme, bitte] }
+        - { idea: "Une boisson", hint: "eine heiße Schokolade, einen Orangensaft…", keywords: [schokolade, saft, orangensaft, apfelsaft, wasser, cola, tee, kaffee, eistee, limonade] }
+      model: "Ich hätte gern eine heiße Schokolade, bitte."
+    - say: "Möchtest du auch etwas essen?"
+      task: "Demande quels gâteaux il y a."
+      ideas:
+        - { idea: "Poser une question", hint: "Was für Kuchen gibt es?", keywords: [was fur, was für, welche, gibt es, haben sie, habt ihr] }
+        - { idea: "Gâteau", hint: "Kuchen, Torte", keywords: [kuchen, torte, gebäck, gebaeck, gipfeli, croissant, sandwich] }
+      model: "Ja, was für Kuchen gibt es?"
+    - say: "Wir haben Apfelstrudel, Schokoladentorte und Käsekuchen."
+      task: "Choisis et dis pourquoi."
+      ideas:
+        - { idea: "Ton choix", hint: "Ich nehme den Apfelstrudel", keywords: [apfelstrudel, strudel, schokoladentorte, torte, kasekuchen, käsekuchen, ich nehme] }
+        - { idea: "Une raison", hint: "weil ich Äpfel liebe", keywords: [weil, denn, mag, liebe, lecker, gern] }
+      model: "Ich nehme den Apfelstrudel, weil ich Äpfel sehr gern mag."
+    - say: "Gern. Sonst noch etwas?"
+      task: "Dis non merci et demande l'addition."
+      ideas:
+        - { idea: "Refuser poliment", hint: "Nein, danke", keywords: [nein danke, nein, das ist alles, nichts] }
+        - { idea: "L'addition", hint: "Die Rechnung, bitte / Ich möchte bezahlen", keywords: [rechnung, bezahlen, zahlen, was kostet, wie viel] }
+      model: "Nein, danke, das ist alles. Ich möchte bitte bezahlen."
+- key: drp-einladung
+  title: Einladung zum Geburtstag
+  card: "Tu invites un·e ami·e allemand·e à ton anniversaire. Vous parlez au téléphone."
+  partner: Deine Freundin Lena
+  turns:
+    - say: "Hallo, hier ist Lena!"
+      task: "Salue et invite Lena à ton anniversaire."
+      ideas:
+        - { idea: "Saluer", hint: "Hallo Lena!", keywords: [hallo, hi, hey] }
+        - { idea: "Inviter", hint: "Ich lade dich zu meinem Geburtstag ein / Hast du Lust…?", keywords: [lade dich, einladen, einladung, hast du lust, kommst du, mochtest du, möchtest du, geburtstag, party] }
+      model: "Hallo Lena! Ich habe am Samstag Geburtstag. Ich lade dich zu meiner Party ein!"
+    - say: "Oh, toll! Wann und wo ist die Party?"
+      task: "Donne le jour, l'heure et le lieu."
+      ideas:
+        - { idea: "Le jour / l'heure", hint: "Am Samstag um 18 Uhr", keywords: [samstag, sonntag, freitag, uhr, um, abend, nachmittag] }
+        - { idea: "Le lieu", hint: "bei mir zu Hause / im Jugendzentrum", keywords: [bei mir, zu hause, zuhause, im, in der, garten, park, jugendzentrum, adresse] }
+      model: "Am Samstag um achtzehn Uhr, bei mir zu Hause."
+    - say: "Super! Soll ich etwas mitbringen?"
+      task: "Réponds (boissons, chips, musique…)."
+      ideas:
+        - { idea: "Une chose à apporter", hint: "Du kannst Chips mitbringen", keywords: [mitbringen, bring, chips, getranke, getränke, kuchen, musik, lautsprecher, salat, nichts] }
+      model: "Ja, du kannst Chips oder Getränke mitbringen, wenn du willst."
+    - say: "Okay. Wer kommt noch?"
+      task: "Dis qui vient et termine la conversation."
+      ideas:
+        - { idea: "Qui vient", hint: "Meine Freunde aus der Klasse…", keywords: [freunde, klasse, kommen, kommt, cousin, cousine, leute, personen] }
+        - { idea: "Prendre congé", hint: "Bis Samstag! Tschüss!", keywords: [bis samstag, bis dann, tschuss, tschüss, ciao, bis bald] }
+      model: "Fünf Freunde aus meiner Klasse kommen auch. Bis Samstag, tschüss!"
+- key: drp-weg
+  title: Nach dem Weg fragen
+  card: "Tu es à Lucerne et tu cherches la gare. Tu demandes ton chemin à une passante."
+  partner: Passantin
+  turns:
+    - say: "Ja, bitte?"
+      task: "Excuse-toi et demande où est la gare."
+      ideas:
+        - { idea: "Politesse", hint: "Entschuldigung…", keywords: [entschuldigung, entschuldigen, verzeihung, bitte] }
+        - { idea: "Demander", hint: "Wo ist der Bahnhof? / Wie komme ich zum Bahnhof?", keywords: [wo ist, wie komme, zum bahnhof, bahnhof, weg] }
+      model: "Entschuldigung, wie komme ich zum Bahnhof, bitte?"
+    - say: "Geh hier geradeaus und dann die zweite Straße links."
+      task: "Tu n'as pas tout compris : demande de répéter lentement."
+      ideas:
+        - { idea: "Faire répéter", hint: "Können Sie das bitte wiederholen? Langsamer, bitte.", keywords: [wiederholen, noch einmal, nochmal, langsam, langsamer, nicht verstanden, wie bitte] }
+      model: "Entschuldigung, können Sie das bitte langsamer wiederholen?"
+    - say: "Natürlich. Geradeaus, dann die zweite Straße links."
+      task: "Demande si c'est loin."
+      ideas:
+        - { idea: "Loin ?", hint: "Ist es weit? Wie lange zu Fuß?", keywords: [weit, wie lange, minuten, nah, zu fuss, zu fuß] }
+      model: "Ist es weit? Kann ich zu Fuß gehen?"
+    - say: "Nein, nur fünf Minuten zu Fuß."
+      task: "Remercie et prends congé."
+      ideas:
+        - { idea: "Remercier", hint: "Vielen Dank!", keywords: [danke, vielen dank, merci] }
+        - { idea: "Prendre congé", hint: "Auf Wiedersehen! Schönen Tag!", keywords: [wiedersehen, schonen tag, schönen tag, tschuss, tschüss, ade] }
+      model: "Super, vielen Dank! Auf Wiedersehen!"
+- key: drp-arzt
+  title: Beim Arzt
+  card: "Pendant un échange en Allemagne, tu es malade et tu vas chez le médecin."
+  partner: Ärztin
+  turns:
+    - say: "Guten Tag. Was fehlt dir denn?"
+      task: "Dis que tu te sens mal et où tu as mal."
+      ideas:
+        - { idea: "Se sentir mal", hint: "Mir geht es nicht gut / Ich bin krank", keywords: [nicht gut, schlecht, krank, mir ist] }
+        - { idea: "Où tu as mal", hint: "Ich habe Kopfschmerzen / Halsweh", keywords: [kopfschmerzen, kopfweh, bauchschmerzen, bauchweh, halsweh, halsschmerzen, schmerzen, tut weh, fieber, husten, schnupfen] }
+      model: "Guten Tag. Mir geht es nicht gut. Ich habe Kopfschmerzen und Halsweh."
+    - say: "Seit wann hast du das?"
+      task: "Dis depuis quand."
+      ideas:
+        - { idea: "Depuis quand", hint: "Seit gestern / seit zwei Tagen", keywords: [seit, gestern, tagen, heute morgen, woche] }
+      model: "Seit gestern Abend."
+    - say: "Hast du Fieber?"
+      task: "Réponds et ajoute un autre symptôme."
+      ideas:
+        - { idea: "Répondre", hint: "Ja, ein bisschen / Nein", keywords: [ja, nein, ein bisschen, grad, glaube] }
+        - { idea: "Un autre symptôme", hint: "Ich bin sehr müde / Ich huste", keywords: [mude, müde, huste, husten, schnupfen, schlafe, hunger, schwindlig] }
+      model: "Ja, ein bisschen, achtunddreißig Grad. Und ich bin sehr müde."
+    - say: "Nimm diese Tabletten zweimal pro Tag und bleib zwei Tage im Bett."
+      task: "Demande si tu peux aller à l'école demain et remercie."
+      ideas:
+        - { idea: "La question", hint: "Darf ich morgen in die Schule gehen?", keywords: [darf ich, kann ich, schule, morgen] }
+        - { idea: "Remercier", hint: "Vielen Dank!", keywords: [danke, vielen dank] }
+      model: "Darf ich morgen in die Schule gehen? Vielen Dank, Frau Doktor."
+- key: drp-wochenende
+  title: Das Wochenende planen
+  card: "Avec un·e ami·e, vous organisez votre samedi. Tu fais des propositions."
+  partner: Dein Freund Max
+  turns:
+    - say: "Was machen wir am Samstag?"
+      task: "Propose une activité."
+      ideas:
+        - { idea: "Proposer", hint: "Wollen wir…? / Hast du Lust…? / Wir können…", keywords: [wollen wir, hast du lust, wir konnen, wir können, gehen wir, sollen wir, mochtest du, möchtest du] }
+        - { idea: "Une activité", hint: "ins Kino gehen, schwimmen…", keywords: [kino, schwimmen, schwimmbad, fussball, fußball, shoppen, stadt, wandern, see, spielen, konzert] }
+      model: "Hast du Lust, ins Kino zu gehen?"
+    - say: "Hmm, ins Kino? Das ist teuer. Hast du eine andere Idee?"
+      task: "Propose autre chose et donne une raison."
+      ideas:
+        - { idea: "Autre proposition", hint: "Dann können wir… / Wie wäre es mit…?", keywords: [dann, wie ware, wie wäre, oder, wir konnen, wir können, lieber] }
+        - { idea: "Une raison", hint: "weil das gratis ist / weil das Wetter schön ist", keywords: [weil, denn, gratis, billig, kostet nichts, wetter, sonne] }
+      model: "Dann können wir am See schwimmen gehen, weil das gratis ist und das Wetter schön ist."
+    - say: "Gute Idee! Wann treffen wir uns?"
+      task: "Propose une heure et un lieu de rendez-vous."
+      ideas:
+        - { idea: "L'heure", hint: "um 14 Uhr", keywords: [uhr, um, nachmittag, morgen, mittag, halb] }
+        - { idea: "Le lieu", hint: "am Bahnhof, vor der Schule…", keywords: [am bahnhof, bahnhof, vor der, bei mir, bei dir, bushaltestelle, treffen] }
+      model: "Wir treffen uns um vierzehn Uhr am Bahnhof."
+    - say: "Okay, was soll ich mitnehmen?"
+      task: "Dis ce qu'il faut prendre et prends congé."
+      ideas:
+        - { idea: "À prendre", hint: "ein Badetuch, Sonnencreme, etwas zu essen", keywords: [badetuch, handtuch, badehose, sonnencreme, essen, trinken, wasser, geld, ball] }
+        - { idea: "Prendre congé", hint: "Bis Samstag!", keywords: [bis samstag, bis dann, tschuss, tschüss, ciao] }
+      model: "Nimm ein Badetuch und etwas zu trinken mit. Bis Samstag!"

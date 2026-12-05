@@ -135,6 +135,8 @@ class QuestionOut(BaseModel):
     position: Optional[int]
     answers: list[Any] = []                 # the student's checked answers, in order
     long: bool = False                      # a written explanation: several lines
+    say: Optional[str] = None               # read aloud when the question opens
+    oral: bool = False                      # spoken answer (microphone), checked like a written one
     result: Optional["AnswerOut"] = None    # filled once the question is finished (review, resume)
 
 

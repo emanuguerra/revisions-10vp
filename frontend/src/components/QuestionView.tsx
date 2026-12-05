@@ -4,6 +4,7 @@ import type { Strings } from "../i18n";
 import { speak } from "../speech";
 import type { AnswerResult, Question, Scoring, Side } from "../types";
 import { Climograph } from "./widgets/Climograph";
+import { Mic } from "./Mic";
 import { ForceFigure } from "./widgets/ForceFigure";
 import { TriangleFigure } from "./widgets/TriangleFigure";
 
@@ -47,6 +48,8 @@ export function QuestionView({ question: q, t, scoring, header, isLast, onResult
   const praise = useRef(pick(t.correct));
 
   useEffect(() => { if (!review) inputRef.current?.focus(); }, [q.id, review]);
+  // oral units: the examiner's question is read aloud when it opens
+  useEffect(() => { if (q.say && !review && !q.result) speak(q.say, speechLang); }, [q.id]);  // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (final && !review) nextRef.current?.focus(); }, [final, review]);
 
   function handle(r: AnswerResult) {
@@ -92,7 +95,12 @@ export function QuestionView({ question: q, t, scoring, header, isLast, onResult
       {header}
       <div className="qtype">{q.category}</div>
       <div className={`mq${q.figure ? (q.figure.type === "right-triangle" ? "" : " wide") : " nofig"}`}>
-        <div className="mprompt" dangerouslySetInnerHTML={{ __html: q.prompt }} />
+        <div className="mprompt">
+          <div dangerouslySetInnerHTML={{ __html: q.prompt }} />
+          {q.say && (
+            <button type="button" className="btn ghost small" onClick={() => speak(q.say!, speechLang)}>🔊 Réécouter la question</button>
+          )}
+        </div>
         {q.figure?.type === "right-triangle" && (
           <div>
             <TriangleFigure {...q.figure} sideState={sideState}
@@ -106,8 +114,13 @@ export function QuestionView({ question: q, t, scoring, header, isLast, onResult
 
       {q.long && (
         <form className="typein long" autoComplete="off" onSubmit={e => { e.preventDefault(); if (value.trim()) submit(value); }}>
+          {q.oral && (
+            <Mic lang={speechLang ?? "en-GB"} disabled={done}
+              onText={txt => setValue(v => (v.trim() ? v.trimEnd() + " " : "") + txt)} />
+          )}
           <textarea ref={inputRef} id="answer" value={value} onChange={e => setValue(e.target.value)} disabled={done}
-            rows={6} aria-label={t.yourAnswer} placeholder="Écris ta réponse en quelques phrases…" spellCheck />
+            rows={q.oral ? 4 : 6} aria-label={t.yourAnswer} spellCheck lang={q.oral ? speechLang : undefined}
+            placeholder={q.oral ? "Appuie sur 🎤 et réponds à voix haute : le texte s'écrit ici (tu peux le corriger)…" : "Écris ta réponse en quelques phrases…"} />
           <div className="row">
             <span className="muted small-note">{value.trim() ? value.trim().split(/\s+/).length : 0} mots</span>
             <button className="btn" type="submit" disabled={done || busy}>{t.check}</button>

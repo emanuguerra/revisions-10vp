@@ -77,6 +77,8 @@ def _check_written(q: Question, raw: str) -> Outcome:
     sol = q.solution
     rub = sol["answer"]
     if words(raw) < rub.get("min_words", 12):
+        if q.payload.get("oral"):
+            return Outcome("invalid", f"Dis au moins {rub.get('min_words', 12)} mots : réponds avec une phrase complète.")
         return Outcome("invalid", f"Écris au moins {rub.get('min_words', 12)} mots : explique avec des phrases complètes.")
     g = grade(raw, rub["ideas"])
     q.first_answer = q.first_answer or raw[:200]

@@ -1,0 +1,240 @@
+# Examiner questions (oral TS, A2). Keywords are English words or word starts; accents and case do not matter.
+kind: oral
+items:
+# --- About me ---------------------------------------------------------------
+- key: q-yourself
+  category: moi
+  question: Can you introduce yourself, please?
+  fr: Présente-toi.
+  ideas:
+    - { idea: "Ton nom", hint: "My name is… / I'm…", keywords: [my name, i m, i am, call me] }
+    - { idea: "Ton âge", hint: "I'm … years old", keywords: [years old, fifteen, fourteen, sixteen, thirteen, "14", "15", "16"] }
+    - { idea: "Où tu habites", hint: "I live in…", keywords: [i live, live in, from, lausanne, switzerland, vaud] }
+    - { idea: "Un détail en plus (famille, loisir, école)", hint: "I like… / I have…", keywords: [i like, i love, i have, i ve got, brother, sister, school, play, hobby] }
+  pass: 3
+  model: "My name is Leo and I'm fifteen years old. I live in Lausanne with my parents and my little sister. I love playing football and video games."
+- key: q-family
+  category: moi
+  question: Tell me about your family.
+  fr: Parle-moi de ta famille.
+  ideas:
+    - { idea: "Les membres de ta famille", hint: "I have a brother / my mum…", keywords: [mother, mum, mom, father, dad, brother, sister, parents, grand, cousin, only child, family] }
+    - { idea: "Une description (âge, caractère, métier)", hint: "He is… / she works as…", keywords: [years old, he is, she is, he s, she s, works, funny, kind, nice, older, younger, tall] }
+    - { idea: "Ce que vous faites ensemble ou ton avis", hint: "We often… / I get on well with…", keywords: [we, together, get on, love, like, fun, annoying] }
+  pass: 2
+  model: "There are four people in my family: my mum, my dad, my older brother and me. My brother is eighteen and he's very funny. At the weekend we often go to the mountains together."
+- key: q-describe-friend
+  category: moi
+  question: Can you describe your best friend?
+  fr: Décris ton meilleur ami / ta meilleure amie.
+  ideas:
+    - { idea: "Son nom et comment vous vous connaissez", hint: "His/her name is… we met…", keywords: [name, called, met, know, class, school, since] }
+    - { idea: "Son physique", hint: "He has short hair… she is tall…", keywords: [hair, eyes, tall, short, small, glasses, blond, brown, dark] }
+    - { idea: "Son caractère", hint: "She is kind, funny…", keywords: [funny, kind, nice, friendly, shy, clever, smart, helpful, sporty, cool, chatty] }
+  pass: 2
+  model: "My best friend is called Noah. We met in primary school. He's tall and he has short brown hair. He's really funny and always helpful."
+- key: q-home
+  category: moi
+  question: Where do you live? Describe your home.
+  fr: Où habites-tu ? Décris ton logement.
+  ideas:
+    - { idea: "La ville ou le village", hint: "I live in…", keywords: [i live, live in, town, village, city, lausanne, near] }
+    - { idea: "Le logement (maison, appartement, pièces)", hint: "a flat with three bedrooms…", keywords: [flat, apartment, house, room, bedroom, kitchen, garden, balcony, floor] }
+    - { idea: "Ton avis", hint: "I like it because…", keywords: [like, love, because, quiet, noisy, big, small, nice, beautiful, view] }
+  pass: 2
+  model: "I live in a flat in Lausanne. It has three bedrooms, a kitchen and a small balcony with a view of the lake. I like it because it's near my school."
+# --- School -----------------------------------------------------------------
+- key: q-favourite-subject
+  category: ecole
+  question: What is your favourite subject at school, and why?
+  fr: Quelle est ta branche préférée, et pourquoi ?
+  ideas:
+    - { idea: "La branche", hint: "My favourite subject is…", keywords: [maths, math, english, german, french, science, physics, history, geography, sport, music, art, biology, subject] }
+    - { idea: "Une raison (because)", hint: "because…", keywords: [because, cause, since, that s why] }
+    - { idea: "Un détail (prof, ce qu'on fait)", hint: "the teacher is… we learn…", keywords: [teacher, learn, interesting, easy, fun, like, good at, experiments, games] }
+  pass: 2
+  model: "My favourite subject is maths because I like solving problems. Our teacher explains very well and I'm quite good at it."
+- key: q-school-day
+  category: ecole
+  question: Can you describe a normal school day?
+  fr: Décris une journée d'école normale.
+  ideas:
+    - { idea: "Les heures (début, fin)", hint: "School starts at…", keywords: [start, begin, finish, end, o clock, at 8, at eight, morning, afternoon, half past] }
+    - { idea: "Les cours ou la pause", hint: "We have… lessons, at lunchtime…", keywords: [lesson, class, break, lunch, canteen, subject, maths, english] }
+    - { idea: "Ce que tu fais avant ou après", hint: "I get up… after school I…", keywords: [get up, bus, walk, bike, after school, homework, go home] }
+  pass: 2
+  model: "I get up at seven and I take the bus to school. Lessons start at eight. At lunchtime I eat at the canteen with my friends. School finishes at four, then I do my homework."
+- key: q-school-change
+  category: ecole
+  question: If you could change one thing at your school, what would it be?
+  fr: Si tu pouvais changer une chose à ton école, que changerais-tu ?
+  ideas:
+    - { idea: "Ce que tu changerais (I would…)", hint: "I would… / I'd like…", keywords: [i would, i want, i d like, would like, change, more, less, shorter, longer, later] }
+    - { idea: "Une raison", hint: "because…", keywords: [because, cause, since, so that, that s why] }
+  pass: 2
+  model: "I would start school later, at nine o'clock, because teenagers need more sleep and we would concentrate better."
+- key: q-homework
+  category: ecole
+  question: What do you think about homework?
+  fr: Que penses-tu des devoirs ?
+  ideas:
+    - { idea: "Ton avis", hint: "I think… / In my opinion…", keywords: [i think, opinion, i like, i don t like, i hate, useful, boring, important, too much, necessary] }
+    - { idea: "Une raison ou un exemple", hint: "because… for example…", keywords: [because, cause, example, since, learn, practise, practice, time] }
+  pass: 2
+  model: "I think homework is useful because we practise what we learn in class. But sometimes we have too much and I don't have time for sport."
+# --- Free time --------------------------------------------------------------
+- key: q-free-time
+  category: loisirs
+  question: What do you do in your free time?
+  fr: Que fais-tu pendant ton temps libre ?
+  ideas:
+    - { idea: "Une activité", hint: "I play… I go… I watch…", keywords: [play, go, watch, read, listen, meet, swim, ride, dance, draw, cook, train, games, music, football] }
+    - { idea: "Quand / combien de fois", hint: "every week, at the weekend…", keywords: [every, often, usually, sometimes, always, never, weekend, after school, monday, tuesday, wednesday, thursday, friday, saturday, sunday, times a week, once, twice] }
+    - { idea: "Ton avis ou une raison", hint: "I love it because…", keywords: [because, love, like, enjoy, fun, relax, favourite, great, cool] }
+  pass: 2
+  model: "In my free time I play basketball. I train twice a week, on Tuesdays and Fridays. I also like listening to music because it helps me relax."
+- key: q-last-weekend
+  category: loisirs
+  question: What did you do last weekend?
+  fr: Qu'as-tu fait le week-end passé ? (au passé)
+  ideas:
+    - { idea: "Des activités au passé", hint: "I went… I played… I visited…", keywords: [went, played, watched, visited, saw, met, had, did, stayed, was, were, ate, made, read, bought] }
+    - { idea: "Avec qui ou où", hint: "with my friends, in…", keywords: [with, friends, family, parents, at home, in, cinema, town, mountains] }
+    - { idea: "Ton avis", hint: "It was great / boring…", keywords: [it was, great, fun, boring, nice, amazing, tired, enjoyed, loved] }
+  pass: 2
+  model: "Last Saturday I went to the cinema with my friends. We watched an action film. On Sunday I stayed at home and played video games. It was a nice weekend."
+- key: q-next-weekend
+  category: loisirs
+  question: What are you going to do next weekend?
+  fr: Que vas-tu faire le week-end prochain ? (au futur)
+  ideas:
+    - { idea: "Un projet au futur", hint: "I'm going to… / I will…", keywords: [going to, i will, i ll, gonna, i m meeting, i m visiting, i m playing, plan] }
+    - { idea: "Quand / avec qui", hint: "on Saturday, with…", keywords: [saturday, sunday, morning, afternoon, evening, with, friends, family] }
+  pass: 2
+  model: "Next Saturday I'm going to play a football match with my team. On Sunday I'm going to visit my grandparents with my parents."
+- key: q-technology
+  category: loisirs
+  question: How much time do you spend on your phone? Is it a problem?
+  fr: Combien de temps passes-tu sur ton téléphone ? Est-ce un problème ?
+  ideas:
+    - { idea: "Combien de temps / pour faire quoi", hint: "about two hours a day, to chat…", keywords: [hour, minutes, a day, every day, chat, message, social, games, videos, music, youtube, instagram, snapchat, tiktok] }
+    - { idea: "Ton avis (problème ou pas)", hint: "I think it's (not) a problem because…", keywords: [problem, i think, too much, addicted, ok, okay, not bad, useful, dangerous, because] }
+  pass: 2
+  model: "I spend about two hours a day on my phone, mostly to chat with my friends and watch videos. I think it's not a big problem, but at night I should stop earlier."
+- key: q-music-film
+  category: loisirs
+  question: What kind of music or films do you like?
+  fr: Quel genre de musique ou de films aimes-tu ?
+  ideas:
+    - { idea: "Un genre", hint: "I like pop, comedies…", keywords: [pop, rap, rock, hip hop, electro, classical, comed, action, horror, science fiction, sci fi, cartoon, series, thriller, romantic, fantasy] }
+    - { idea: "Un exemple (artiste, titre)", hint: "My favourite singer is…", keywords: [favourite, singer, band, actor, film called, my favourite] }
+    - { idea: "Une raison", hint: "because…", keywords: [because, cause, since, makes me, funny, exciting, relax] }
+  pass: 2
+  model: "I like rap and pop music. My favourite singer is Stromae because his songs are original. For films, I prefer comedies because they make me laugh."
+# --- Holidays and travel ----------------------------------------------------
+- key: q-last-holiday
+  category: vacances
+  question: Tell me about your last holidays.
+  fr: Raconte tes dernières vacances. (au passé)
+  ideas:
+    - { idea: "Où et avec qui", hint: "I went to… with…", keywords: [went, with, family, friends, parents, italy, france, spain, mountains, beach, sea] }
+    - { idea: "Ce que tu as fait (passé)", hint: "We visited… I swam…", keywords: [visited, swam, played, saw, ate, stayed, walked, skied, did, went] }
+    - { idea: "Ton avis", hint: "It was…", keywords: [it was, great, amazing, fantastic, boring, beautiful, loved, enjoyed, hot, cold] }
+  pass: 2
+  model: "Last summer I went to Italy with my family. We stayed near the sea for two weeks. I swam every day and we ate a lot of pizza. It was fantastic!"
+- key: q-dream-trip
+  category: vacances
+  question: Which country would you like to visit, and why?
+  fr: Quel pays aimerais-tu visiter, et pourquoi ?
+  ideas:
+    - { idea: "Le pays (I'd like to…)", hint: "I would like to visit…", keywords: [would like, i d like, i want, i would, dream, visit, go to, travel] }
+    - { idea: "Une raison", hint: "because…", keywords: [because, cause, since, that s why] }
+    - { idea: "Ce que tu y ferais", hint: "I would see… I would try…", keywords: [see, visit, try, eat, learn, meet, discover, beach, city, culture, food] }
+  pass: 2
+  model: "I would like to visit Japan because the culture is very different. I would visit Tokyo, try real sushi and see the temples in Kyoto."
+- key: q-transport
+  category: vacances
+  question: How do you usually travel when you go on holiday?
+  fr: Comment voyages-tu en général pendant les vacances ?
+  ideas:
+    - { idea: "Le moyen de transport", hint: "by car, by train, by plane…", keywords: [car, train, plane, fly, bus, boat, ferry, bike, by] }
+    - { idea: "Ton avis ou une comparaison", hint: "I prefer… because… faster / cheaper…", keywords: [prefer, because, faster, slower, cheaper, more comfortable, better, environment, like, hate] }
+  pass: 2
+  model: "We usually travel by car, but I prefer the train because it's more comfortable and better for the environment."
+# --- Future and jobs --------------------------------------------------------
+- key: q-dream-job
+  category: futur
+  question: What would you like to do later? What is your dream job?
+  fr: Que voudrais-tu faire plus tard ? Quel est le métier de tes rêves ?
+  ideas:
+    - { idea: "Le métier", hint: "I'd like to be a…", keywords: [would like to be, i d like to be, want to be, become, be a, be an, job, work as, engineer, doctor, teacher, nurse, architect, pilot, vet, lawyer, designer, developer] }
+    - { idea: "Une raison", hint: "because…", keywords: [because, cause, since, love, interested] }
+    - { idea: "Ce qu'il faut faire (études…)", hint: "I need to study… go to the gymnase…", keywords: [study, university, gymnase, school, need to, have to, learn, apprenticeship] }
+  pass: 2
+  model: "I'd like to be an engineer because I love maths and physics. First I need to go to the gymnase and then study at the EPFL."
+- key: q-future-life
+  category: futur
+  question: How do you imagine your life in ten years?
+  fr: Comment imagines-tu ta vie dans dix ans ? (au futur)
+  ideas:
+    - { idea: "Des phrases au futur", hint: "I will… / I'll probably…", keywords: [will, i ll, going to, probably, maybe, hope] }
+    - { idea: "Travail, logement ou famille", hint: "I'll work as… I'll live in…", keywords: [work, job, live, flat, house, city, country, married, children, family, car, study] }
+  pass: 2
+  model: "In ten years I'll be twenty-five. I'll probably work as an architect and I'll live in a flat in Geneva or maybe in another country."
+- key: q-summer-job
+  category: futur
+  question: Have you ever had a job, or would you like a summer job?
+  fr: As-tu déjà eu un petit job, ou aimerais-tu un job d'été ?
+  ideas:
+    - { idea: "Le job (fait ou souhaité)", hint: "I worked as… / I'd like to work in…", keywords: [worked, babysit, deliver, shop, restaurant, farm, camp, would like, i d like, want, job, work] }
+    - { idea: "Une raison ou ce que tu ferais avec l'argent", hint: "to earn money for…", keywords: [because, money, earn, save, buy, experience, learn] }
+  pass: 2
+  model: "Last summer I worked in my uncle's restaurant for two weeks. I'd like to do it again because I want to earn money for a new bike."
+# --- Health and food --------------------------------------------------------
+- key: q-healthy
+  category: sante
+  question: What do you do to stay healthy?
+  fr: Que fais-tu pour rester en bonne santé ?
+  ideas:
+    - { idea: "Sport ou activité", hint: "I do sport… I walk…", keywords: [sport, play, run, swim, walk, bike, train, gym, exercise, football, basketball] }
+    - { idea: "Alimentation ou sommeil", hint: "I eat fruit… I sleep…", keywords: [eat, fruit, vegetable, water, drink, sleep, sugar, fast food, healthy, breakfast] }
+  pass: 2
+  model: "I do sport three times a week and I walk to school. I try to eat fruit and vegetables every day and drink a lot of water."
+- key: q-food
+  category: sante
+  question: What is your favourite meal? Can you describe it?
+  fr: Quel est ton plat préféré ? Décris-le.
+  ideas:
+    - { idea: "Le plat", hint: "My favourite meal is…", keywords: [favourite, pizza, pasta, burger, curry, fondue, raclette, sushi, lasagne, chicken, rice, steak, meal, dish] }
+    - { idea: "Les ingrédients ou qui le prépare", hint: "It's made with… my dad cooks it…", keywords: [made with, there is, there are, cheese, tomato, meat, vegetables, cook, cooks, makes, prepare] }
+    - { idea: "Quand tu le manges / ton avis", hint: "We eat it on…, it's delicious", keywords: [delicious, tasty, eat it, on sunday, birthday, often, because, love] }
+  pass: 2
+  model: "My favourite meal is lasagne. It's made with pasta, meat, tomatoes and cheese. My mum cooks it for my birthday and it's delicious."
+# --- Opinions and town ------------------------------------------------------
+- key: q-town
+  category: ville
+  question: What can young people do in your town?
+  fr: Que peuvent faire les jeunes dans ta ville ?
+  ideas:
+    - { idea: "Des activités ou des lieux", hint: "There is a cinema… you can…", keywords: [there is, there are, you can, we can, cinema, park, lake, pool, sports, shop, café, cafe, concert, skate, club] }
+    - { idea: "Ton avis (assez ou pas)", hint: "I think there is enough / not enough…", keywords: [i think, enough, not enough, boring, great, lots, a lot, nothing, because] }
+  pass: 2
+  model: "In Lausanne there are a lot of things to do. You can swim in the lake in summer, go to the cinema or meet friends in the park. I think it's a great town for young people."
+- key: q-city-country
+  category: ville
+  question: Would you prefer to live in a big city or in the countryside? Why?
+  fr: Préférerais-tu vivre dans une grande ville ou à la campagne ? Pourquoi ?
+  ideas:
+    - { idea: "Ton choix", hint: "I would prefer… / I'd rather…", keywords: [prefer, rather, city, countryside, country, village, town] }
+    - { idea: "Une raison (comparaison)", hint: "because it's quieter / there are more…", keywords: [because, cause, quieter, noisier, more, less, better, cheaper, nature, transport, shops, friends] }
+  pass: 2
+  model: "I would prefer to live in a big city because there are more shops, cinemas and public transport. The countryside is quieter, but it's a bit boring for me."
+- key: q-environment
+  category: ville
+  question: What do you do to protect the environment?
+  fr: Que fais-tu pour protéger l'environnement ?
+  ideas:
+    - { idea: "Un geste concret", hint: "I recycle… I take the bus…", keywords: [recycle, bike, walk, bus, train, turn off, switch off, save, water, plastic, rubbish, waste, shower, second hand, buy less] }
+    - { idea: "Une raison ou un avis", hint: "because… I think we should…", keywords: [because, should, must, important, climate, planet, pollution, i think] }
+  pass: 2
+  model: "I recycle paper and plastic, and I go to school by bike. I think everyone should do something because climate change is a big problem."

@@ -26,7 +26,7 @@ def q_out(q: Question) -> QuestionOut:
         prompt=p["prompt"], choices=p.get("choices"), unit=p.get("unit", ""), figure=p.get("figure"),
         has_hint=p["has_hint"], hint=q.solution.get("hint") if q.hint_used else None,
         max_tries=p["max_tries"], tries=q.tries, eliminated=q.eliminated, status=q.status, position=q.position,
-        long=p.get("long", False),
+        long=p.get("long", False), say=p.get("say"), oral=p.get("oral", False),
         answers=q.answers or [], result=result,
     )
 

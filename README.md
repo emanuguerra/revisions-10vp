@@ -127,6 +127,12 @@ questions, figures drawn as inline SVG in the prompt).
 matter, a keyword can be the start of a word). Two attempts, hints for the missing ideas, then the checklist
 of ideas found and a model answer. A test checks that every model answer passes its own rubric.
 
+**Speaking units** (`anglais-oral`, `allemand-oral`, generators `oral.question` / `oral.roleplay`): the question is
+read aloud (`say`), the student answers into the microphone (`oral`: browser dictation + recording, `frontend/src/components/Mic.tsx`)
+or types, and the answer is checked with the expected ideas like a written answer. Role-play items (`kind: roleplay`) are
+dialogues: in a mission the turns of one card follow each other, so the mock oral (`exam`) plays a whole role-play.
+Quote `yes`/`no` and numbers in keyword lists (YAML reads them as booleans and integers).
+
 **New interactive widget**: add a component in `frontend/src/components/widgets/` and register it in `widgets/index.tsx`.
 
 ## Knowledge base (fiches)
